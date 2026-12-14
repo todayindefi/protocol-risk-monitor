@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T12:42:09Z",
+  "generated_at": "2026-12-14T13:42:05Z",
   "schema_version": 1,
   "dedup_check": {
     "ok": true,
     "warnings": []
   },
   "tier_a": {
-    "generated_at": "2026-12-14T12:42:09Z",
+    "generated_at": "2026-12-14T13:42:05Z",
     "panels": [
       {
         "collateral": "sUSDai",
         "tier": "sensitive",
         "deviation_threshold_pct": 2.0,
-        "total_collateral_usd": 70453229.0889329,
+        "total_collateral_usd": 70454110.81530379,
         "n_vaults": 4,
         "vault_ids": [
           171,
@@ -33,7 +33,7 @@
         "collateral": "PST",
         "tier": "sensitive",
         "deviation_threshold_pct": 2.0,
-        "total_collateral_usd": 52564015.63065793,
+        "total_collateral_usd": 52572323.3823996,
         "n_vaults": 3,
         "vault_ids": [
           165,
@@ -53,7 +53,7 @@
         "collateral": "reUSD",
         "tier": "sensitive",
         "deviation_threshold_pct": 2.0,
-        "total_collateral_usd": 31010154.423442792,
+        "total_collateral_usd": 32673210.865544204,
         "n_vaults": 5,
         "vault_ids": [
           160,
@@ -78,7 +78,7 @@
         "collateral": "PAXG",
         "tier": "sensitive",
         "deviation_threshold_pct": 2.0,
-        "total_collateral_usd": 1538888.4778935548,
+        "total_collateral_usd": 1543539.2769701479,
         "n_vaults": 3,
         "vault_ids": [
           119,
@@ -90,7 +90,17 @@
         "oracle_price": null,
         "deviation_pct": null,
         "bad_debt_usd": 0.0,
-        "bad_debt_branches": [],
+        "bad_debt_branches": [
+          {
+            "branch_id": 1,
+            "status": 1,
+            "status_label": "liquidated",
+            "debt_normal_usd": 2676.200277543272,
+            "collateral_normal_usd": 3581.245107208507,
+            "tick": -13213,
+            "ratio_pct": 2.5058189669581243e-07
+          }
+        ],
         "backing_ratio": null,
         "notes": []
       },
@@ -98,7 +108,7 @@
         "collateral": "XAUt",
         "tier": "sensitive",
         "deviation_threshold_pct": 2.0,
-        "total_collateral_usd": 357204.97091835586,
+        "total_collateral_usd": 357685.73446473543,
         "n_vaults": 3,
         "vault_ids": [
           116,
@@ -110,14 +120,24 @@
         "oracle_price": null,
         "deviation_pct": null,
         "bad_debt_usd": 0.0,
-        "bad_debt_branches": [],
+        "bad_debt_branches": [
+          {
+            "branch_id": 1,
+            "status": 1,
+            "status_label": "liquidated",
+            "debt_normal_usd": 583.7959731727854,
+            "collateral_normal_usd": 782.8780877191169,
+            "tick": 5225,
+            "ratio_pct": 251902.63744905623
+          }
+        ],
         "backing_ratio": null,
         "notes": []
       }
     ]
   },
   "tier_b": {
-    "generated_at": "2026-12-14T12:42:09Z",
+    "generated_at": "2026-12-14T13:42:05Z",
     "status": "stub",
     "addresses_to_watch": {
       "governor_bravo": "0x0204cd037B2ec03605CFdFe482D8e257C765fA1B",
@@ -133,15 +153,544 @@
     ]
   },
   "tier_c": {
-    "generated_at": "2026-12-14T12:42:09Z",
+    "generated_at": "2026-12-14T13:42:05Z",
     "totals": {
-      "collateral_usd": 432261581.61438525,
-      "debt_usd": 341708898.7652429,
-      "utilization_pct": 79.05141546214874,
-      "absorbed_supply_usd": 155.79412674753974,
-      "absorbed_borrow_usd": 130.2118609173576
+      "collateral_usd": 434444657.26818746,
+      "debt_usd": 343345730.96013033,
+      "utilization_pct": 79.03094795067976,
+      "absorbed_supply_usd": 156.3013016300155,
+      "absorbed_borrow_usd": 130.2176746514873
     },
-    "liquidity_layer_utilization": [],
+    "liquidity_layer_utilization": [
+      {
+        "asset_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "asset_symbol": "USDC",
+        "utilization_pct": 82.76,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 143189392.80885392,
+        "total_borrow_usd": 118544841.24043553,
+        "borrow_apr_pct": 5.84,
+        "supply_apr_pct": 4.35,
+        "fee_pct": 10.0,
+        "status": "warn"
+      },
+      {
+        "asset_address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+        "asset_symbol": "USDT",
+        "utilization_pct": 77.91,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 127381957.44930182,
+        "total_borrow_usd": 99169070.36478585,
+        "borrow_apr_pct": 5.49,
+        "supply_apr_pct": 3.84,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE",
+        "asset_symbol": "ETH",
+        "utilization_pct": 85.83,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 76067141.41433328,
+        "total_borrow_usd": 65382950.74806506,
+        "borrow_apr_pct": 2.14,
+        "supply_apr_pct": 1.65,
+        "fee_pct": 10.0,
+        "status": "warn"
+      },
+      {
+        "asset_address": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+        "asset_symbol": "wstETH",
+        "utilization_pct": 37.35,
+        "max_utilization_pct": 95.0,
+        "total_supply_usd": 79781309.21134377,
+        "total_borrow_usd": 29778502.319701366,
+        "borrow_apr_pct": 0.14,
+        "supply_apr_pct": 0.04,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x40D16FC0246aD3160Ccc09B8D0D3A2cD28aE6C2f",
+        "asset_symbol": "GHO",
+        "utilization_pct": 84.82,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 24430483.97799395,
+        "total_borrow_usd": 20723359.154844925,
+        "borrow_apr_pct": 6.48,
+        "supply_apr_pct": 4.94,
+        "fee_pct": 10.0,
+        "status": "warn"
+      },
+      {
+        "asset_address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+        "asset_symbol": "WBTC",
+        "utilization_pct": 51.92,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 16914449.92040697,
+        "total_borrow_usd": 8782205.394293236,
+        "borrow_apr_pct": 0.84,
+        "supply_apr_pct": 0.39,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xC139190F447e929f090Edeb554D95AbB8b18aC1C",
+        "asset_symbol": "USDtb",
+        "utilization_pct": 61.35,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 1556610.4806214275,
+        "total_borrow_usd": 955919.2111557738,
+        "borrow_apr_pct": 2.88,
+        "supply_apr_pct": 1.59,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+        "asset_symbol": "cbBTC",
+        "utilization_pct": 9.21,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 9321726.770010225,
+        "total_borrow_usd": 858534.106760621,
+        "borrow_apr_pct": 0.14,
+        "supply_apr_pct": 0.01,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3",
+        "asset_symbol": "USDe",
+        "utilization_pct": 0.01,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 666990.1657645764,
+        "total_borrow_usd": 100.879191905027,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee",
+        "asset_symbol": "weETH",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 7875655.814086783,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+        "asset_symbol": "sUSDe",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 168354.89726233087,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x917ceE801a67f933F2e6b33fC0cD1ED2d5909D88",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x8236a87084f8B84306f72007F36F2618A5634494",
+        "asset_symbol": "LBTC",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 1053507.3542433097,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642",
+        "asset_symbol": "eBTC",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 634268.2245294987,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x6f40d4A6237C257fff2dB00FA0510DeEECd303eb",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xA1290d69c65A6Fe4DF752f95823fae25cB99e5A7",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xd5F7838F5C461fefF7FE49ea5ebaF7728bB0ADfa",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x18084fbA666a33d37592fA2633fD49a74DD93a88",
+        "asset_symbol": "tBTC",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 127.12401516097154,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x66a1E37c9b0eAddca17d3662D6c05F4DECf3e110",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x15700B564Ca08D9439C58cA5053166E8317aa138",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xbf5495Efe5DB9ce00f80364C8B423567e58d2110",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x73A15FeD60Bf67631dC6cd7Bc5B6e8da8190aCF5",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x085780639CC2cACd35E474e71f4d000e2405d8f6",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xb01dd87B29d187F3E3a4Bf6cdAebfb97F3D9aB98",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x1202F5C7b4B9E47a1A484E8B270be34dbbC75055",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x4956b52aE2fF65D74CA2d61207523288e4528f96",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x45804880De22913dAFE09f4980848ECE6EcbAf78",
+        "asset_symbol": "PAXG",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 2740336.468455927,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x68749665FF8D2d112Fa859AA293F07A622782F38",
+        "asset_symbol": "XAUt",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 1285095.6527059264,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x48f9e38f3070AD8945DFEae3FA70987722E3D89c",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xbEeFc011e94f43b8B7b455eBaB290C7Ab4E216f1",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x80ac24aA929eaF5013f6436cdA2a7ba190f5Cc0b",
+        "asset_symbol": "syrupUSDC",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 68202.90916954972,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x356B8d89c1e1239Cbbb9dE4815c39A1474d5BA7D",
+        "asset_symbol": "syrupUSDT",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 14219.442502926215,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xC58D044404d8B14e953C115E67823784dEA53d8F",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x3d7d6fdf07EE548B939A80edbc9B2256d0cdc003",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xf1C9acDc66974dFB6dEcB12aA385b9cD01190E38",
+        "asset_symbol": "osETH",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 8899159.65051807,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x5086bf358635B81D8C47C66d1C8b9E567Db70c72",
+        "asset_symbol": "reUSD",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 42888705.60624904,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x22aE3D9a738471f405169Af055d31c687087d4c7",
+        "asset_symbol": "PST",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 55740636.7644483,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x0A1a1A107E45b7Ced86833863f482BC5f4ed82EF",
+        "asset_symbol": "USDai",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 0.010648744068657153,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x0B2b2B2076d95dda7817e785989fE353fe955ef9",
+        "asset_symbol": "sUSDai",
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": 78027204.78393559,
+        "total_borrow_usd": 0.0,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x23238f20b894f29041f48D88eE91131C395Aaa71",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0xd0580192E98eA6CEB9c7b6191Ed2E27560911697",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      },
+      {
+        "asset_address": "0x0CB6d03B0aC88A463F67B7Ad99f9f3ec4678092E",
+        "asset_symbol": null,
+        "utilization_pct": 0.0,
+        "max_utilization_pct": 100.0,
+        "total_supply_usd": null,
+        "total_borrow_usd": null,
+        "borrow_apr_pct": 0.0,
+        "supply_apr_pct": 0.0,
+        "fee_pct": 10.0,
+        "status": "ok"
+      }
+    ],
     "tick_density": {
       "0xa0f83fc5885cebc0420ce7c7b139adc80c4f4d91": {
         "vault_id": 3,
@@ -154,15 +703,15 @@
         "ticks": [
           {
             "tick": 50,
-            "debt_normal_usd": 1.688521386648679,
-            "collateral_normal_usd": 1.8304148105902545,
+            "debt_normal_usd": 1.6918916331086535,
+            "collateral_normal_usd": 1.8355892289681042,
             "ratio_pct": 107.78235821658122,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 1.688521386648679
+        "vault_debt_usd_in_window": 1.6918916331086535
       },
       "0x40d9b8417e6e1dcd358f04e3328bced061018a82": {
         "vault_id": 6,
@@ -175,64 +724,64 @@
         "ticks": [
           {
             "tick": -162,
-            "debt_normal_usd": 0.19894877569295386,
-            "collateral_normal_usd": 0.2101027293707941,
+            "debt_normal_usd": 0.19951120810258843,
+            "collateral_normal_usd": 0.21077098470730932,
             "ratio_pct": 78.44143174816534,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -163,
-            "debt_normal_usd": 240.52027603219005,
-            "collateral_normal_usd": 254.3859203797426,
+            "debt_normal_usd": 241.20023195523532,
+            "collateral_normal_usd": 255.19502338062787,
             "ratio_pct": 78.3239458294212,
             "distance_pct_from_top": -0.1497753369945065
           },
           {
             "tick": -166,
-            "debt_normal_usd": 2.2484490161190633,
-            "collateral_normal_usd": 2.388786203806869,
+            "debt_normal_usd": 2.2548054291890804,
+            "collateral_normal_usd": 2.3963840067162763,
             "ratio_pct": 77.97254280895957,
             "distance_pct_from_top": -0.5977567323236954
           },
           {
             "tick": -169,
-            "debt_normal_usd": 186.74870298697098,
-            "collateral_normal_usd": 199.29880420873172,
+            "debt_normal_usd": 187.27664553223906,
+            "collateral_normal_usd": 199.9326964474115,
             "ratio_pct": 77.62271636998248,
             "distance_pct_from_top": -1.043728244037312
           },
           {
             "tick": -170,
-            "debt_normal_usd": 0.34340790260116794,
-            "collateral_normal_usd": 0.3670357246097704,
+            "debt_normal_usd": 0.3443787240273123,
+            "collateral_normal_usd": 0.36820312296959534,
             "ratio_pct": 77.50645668495504,
             "distance_pct_from_top": -1.1919403335370227
           },
           {
             "tick": -174,
-            "debt_normal_usd": 737124.7855268501,
-            "collateral_normal_usd": 792579.5842052574,
+            "debt_normal_usd": 739208.6529338348,
+            "collateral_normal_usd": 795100.472621816,
             "ratio_pct": 77.04315662213517,
             "distance_pct_from_top": -1.7825721622717228
           },
           {
             "tick": -176,
-            "debt_normal_usd": 8.038898512828512,
-            "collateral_normal_usd": 8.66962514701087,
+            "debt_normal_usd": 8.061624649471668,
+            "collateral_normal_usd": 8.697199863852608,
             "ratio_pct": 76.81254615544,
             "distance_pct_from_top": -2.076562801600612
           },
           {
             "tick": -178,
-            "debt_normal_usd": 4.759570224764212,
-            "collateral_normal_usd": 5.148413499183263,
+            "debt_normal_usd": 4.773025630765181,
+            "collateral_normal_usd": 5.164788606759064,
             "ratio_pct": 76.58262596663167,
             "distance_pct_from_top": -2.3696734494869087
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 737567.6437803013
+        "vault_debt_usd_in_window": 739652.7631569637
       },
       "0x4045720a33193b4fe66c94dfbc8d37b0b4d9b469": {
         "vault_id": 7,
@@ -245,15 +794,15 @@
         "ticks": [
           {
             "tick": -18504,
-            "debt_normal_usd": 111.58489043786251,
-            "collateral_normal_usd": 126.32790697313972,
+            "debt_normal_usd": 111.58914025830164,
+            "collateral_normal_usd": 126.30292445208123,
             "ratio_pct": 9.010606787099524e-11,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 111.58489043786251
+        "vault_debt_usd_in_window": 111.58914025830164
       },
       "0xbfadea65591235f38809076e14803ac84acf3f97": {
         "vault_id": 8,
@@ -266,15 +815,15 @@
         "ticks": [
           {
             "tick": -18504,
-            "debt_normal_usd": 110.44265269642203,
-            "collateral_normal_usd": 126.32790276716634,
+            "debt_normal_usd": 110.44717273765116,
+            "collateral_normal_usd": 126.3029202469396,
             "ratio_pct": 9.010606787099524e-11,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 110.44265269642203
+        "vault_debt_usd_in_window": 110.44717273765116
       },
       "0x0c8c77b7ff4c2af7f6cebbe67350a490e3dd6cb3": {
         "vault_id": 11,
@@ -283,26 +832,26 @@
         "top_tick": -13758,
         "to_tick_scanned": -13777,
         "liquidation_threshold_pct": 92.0,
-        "liquidation_tick_estimated": -13633,
+        "liquidation_tick_estimated": -13632,
         "ticks": [
           {
             "tick": -13758,
-            "debt_normal_usd": 1332469.1542978187,
-            "collateral_normal_usd": 1550079.3780080606,
+            "debt_normal_usd": 1332519.893845338,
+            "collateral_normal_usd": 1553172.4266980144,
             "ratio_pct": 1.1070824445267301e-07,
             "distance_pct_from_top": 0.0
           },
           {
-            "tick": -13760,
-            "debt_normal_usd": 81144.22762402058,
-            "collateral_normal_usd": 94679.57773352794,
-            "ratio_pct": 1.1037686550820101e-07,
-            "distance_pct_from_top": -0.29932634747330544
+            "tick": -13775,
+            "debt_normal_usd": 70596.5875299568,
+            "collateral_normal_usd": 84410.38690712086,
+            "ratio_pct": 1.079229361732251e-07,
+            "distance_pct_from_top": -2.5158996000867906
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 1413613.3819218392
+        "vault_debt_usd_in_window": 1403116.4813752947
       },
       "0xe16a6f5359abb1f61ce71e25dd0932e3e00b00eb": {
         "vault_id": 12,
@@ -311,19 +860,19 @@
         "top_tick": -13753,
         "to_tick_scanned": -13772,
         "liquidation_threshold_pct": 92.0,
-        "liquidation_tick_estimated": -13633,
+        "liquidation_tick_estimated": -13632,
         "ticks": [
           {
             "tick": -13753,
-            "debt_normal_usd": 1326566.621746015,
-            "collateral_normal_usd": 1546722.926262941,
+            "debt_normal_usd": 1326620.910207373,
+            "collateral_normal_usd": 1549809.277445128,
             "ratio_pct": 1.1154105096077468e-07,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 1326566.621746015
+        "vault_debt_usd_in_window": 1326620.910207373
       },
       "0x82b27fa821419f5689381b565a8b0786aa2548de": {
         "vault_id": 13,
@@ -336,99 +885,99 @@
         "ticks": [
           {
             "tick": 74,
-            "debt_normal_usd": 415963.4866472194,
-            "collateral_normal_usd": 437406.44301760104,
+            "debt_normal_usd": 416793.7393639578,
+            "collateral_normal_usd": 438642.9517719944,
             "ratio_pct": 111.73019805113167,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": 73,
-            "debt_normal_usd": 706745.493946319,
-            "collateral_normal_usd": 744293.0572348234,
+            "debt_normal_usd": 708156.140277614,
+            "collateral_normal_usd": 746397.1069025783,
             "ratio_pct": 111.56285377047594,
             "distance_pct_from_top": -0.14977533699451762
           },
           {
             "tick": 72,
-            "debt_normal_usd": 178374.82703331092,
-            "collateral_normal_usd": 188133.1981643657,
+            "debt_normal_usd": 178730.8587271883,
+            "collateral_normal_usd": 188665.03382942217,
             "ratio_pct": 111.39576013028052,
             "distance_pct_from_top": -0.29932634747331655
           },
           {
             "tick": 71,
-            "debt_normal_usd": 478577.2966057641,
-            "collateral_normal_usd": 505516.015320527,
+            "debt_normal_usd": 479532.52492130426,
+            "collateral_normal_usd": 506945.0637225524,
             "ratio_pct": 111.2289167551478,
             "distance_pct_from_top": -0.4486533674221804
           },
           {
             "tick": 70,
-            "debt_normal_usd": 28275.809291899797,
-            "collateral_normal_usd": 29912.232269266216,
+            "debt_normal_usd": 28332.24710011176,
+            "collateral_normal_usd": 29996.791465077848,
             "ratio_pct": 111.06232327024242,
             "distance_pct_from_top": -0.5977567323237065
           },
           {
             "tick": 68,
-            "debt_normal_usd": 61559.01529611268,
-            "collateral_normal_usd": 65317.16883881196,
+            "debt_normal_usd": 61681.88555114707,
+            "collateral_normal_usd": 65501.81461248688,
             "ratio_pct": 110.72988447457858,
             "distance_pct_from_top": -0.895293836403388
           },
           {
             "tick": 66,
-            "debt_normal_usd": 81292.46969113745,
-            "collateral_normal_usd": 86514.30292480956,
+            "debt_normal_usd": 81454.72742764086,
+            "collateral_normal_usd": 86758.87109396762,
             "ratio_pct": 110.39844075581944,
             "distance_pct_from_top": -1.1919403335370227
           },
           {
             "tick": 65,
-            "debt_normal_usd": 1294455.790694215,
-            "collateral_normal_usd": 1379671.7486333048,
+            "debt_normal_usd": 1297039.4920800847,
+            "collateral_normal_usd": 1383571.956832354,
             "ratio_pct": 110.23309111914071,
             "distance_pct_from_top": -1.3399304378802213
           },
           {
             "tick": 63,
-            "debt_normal_usd": 912051.7735503978,
-            "collateral_normal_usd": 975011.9716521475,
+            "debt_normal_usd": 913872.2060813871,
+            "collateral_normal_usd": 977768.2429824664,
             "ratio_pct": 109.90313443378685,
             "distance_pct_from_top": -1.6352460205151353
           },
           {
             "tick": 62,
-            "debt_normal_usd": 150293.3467513358,
-            "collateral_normal_usd": 160909.3072528559,
+            "debt_normal_usd": 150593.32851284515,
+            "collateral_normal_usd": 161364.18342182337,
             "ratio_pct": 109.73852664382113,
             "distance_pct_from_top": -1.7825721622717228
           },
           {
             "tick": 60,
-            "debt_normal_usd": 22985.034896544064,
-            "collateral_normal_usd": 24682.462413249876,
+            "debt_normal_usd": 23030.912451377062,
+            "collateral_normal_usd": 24752.23751908374,
             "ratio_pct": 109.41005032024715,
             "distance_pct_from_top": -2.0765628016006343
           },
           {
             "tick": 58,
-            "debt_normal_usd": 0.305978428260161,
-            "collateral_normal_usd": 0.32956116815717346,
+            "debt_normal_usd": 0.3065891535509165,
+            "collateral_normal_usd": 0.3304928079993371,
             "ratio_pct": 109.08255721285485,
             "distance_pct_from_top": -2.36967344948692
           },
           {
             "tick": 56,
-            "debt_normal_usd": 49128205.98243656,
-            "collateral_normal_usd": 53073537.63930909,
+            "debt_normal_usd": 49226264.652956344,
+            "collateral_normal_usd": 53223571.76652699,
             "ratio_pct": 108.75604437861912,
             "distance_pct_from_top": -2.661906739976838
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 53458780.63281924
+        "vault_debt_usd_in_window": 53565483.02204016
       },
       "0x1982cc7b1570c2503282d0a0b41f69b3b28fdcc3": {
         "vault_id": 14,
@@ -437,19 +986,19 @@
         "top_tick": -13742,
         "to_tick_scanned": -13745,
         "liquidation_threshold_pct": 88.0,
-        "liquidation_tick_estimated": -13514,
+        "liquidation_tick_estimated": -13513,
         "ticks": [
           {
             "tick": -13742,
-            "debt_normal_usd": 1331925.7773313762,
-            "collateral_normal_usd": 1808185.0550329937,
+            "debt_normal_usd": 1331976.4961872424,
+            "collateral_normal_usd": 1813296.6318874334,
             "ratio_pct": 1.1339534380784185e-07,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 1331925.7773313762
+        "vault_debt_usd_in_window": 1331976.4961872424
       },
       "0xeaef563015634a9d0ee6cf1357a3b205c35e028d": {
         "vault_id": 16,
@@ -462,85 +1011,85 @@
         "ticks": [
           {
             "tick": -126,
-            "debt_normal_usd": 1.669702906546365,
-            "collateral_normal_usd": 1.7595314454421354,
+            "debt_normal_usd": 1.674423192087394,
+            "collateral_normal_usd": 1.765127832893666,
             "ratio_pct": 82.79037365253312,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -127,
-            "debt_normal_usd": 17.183689375332836,
-            "collateral_normal_usd": 18.135318893316033,
+            "debt_normal_usd": 17.232268029764057,
+            "collateral_normal_usd": 18.193000312620562,
             "ratio_pct": 82.66637409139602,
             "distance_pct_from_top": -0.14977533699451762
           },
           {
             "tick": -128,
-            "debt_normal_usd": 0.07993083903457342,
-            "collateral_normal_usd": 0.08448393010811936,
+            "debt_normal_usd": 0.08015680521232801,
+            "collateral_normal_usd": 0.08475264073988317,
             "ratio_pct": 82.5425602510195,
             "distance_pct_from_top": -0.29932634747330544
           },
           {
             "tick": -129,
-            "debt_normal_usd": 4.577862240968582,
-            "collateral_normal_usd": 4.8458884202812635,
+            "debt_normal_usd": 4.5908039546471935,
+            "collateral_normal_usd": 4.861301312853902,
             "ratio_pct": 82.41893185323963,
             "distance_pct_from_top": -0.4486533674221804
           },
           {
             "tick": -130,
-            "debt_normal_usd": 22.994007037232013,
-            "collateral_normal_usd": 24.376778101263696,
+            "debt_normal_usd": 23.05901158296444,
+            "collateral_normal_usd": 24.454311182828132,
             "ratio_pct": 82.29548862030917,
             "distance_pct_from_top": -0.5977567323236954
           },
           {
             "tick": -132,
-            "debt_normal_usd": 6860.594880898047,
-            "collateral_normal_usd": 7295.000504612815,
+            "debt_normal_usd": 6879.989928179929,
+            "collateral_normal_usd": 7318.203073335686,
             "ratio_pct": 82.04915654008667,
             "distance_pct_from_top": -0.8952938364033658
           },
           {
             "tick": -137,
-            "debt_normal_usd": 0.31981198701508184,
-            "collateral_normal_usd": 0.3426202733079785,
+            "debt_normal_usd": 0.32071610228746766,
+            "collateral_normal_usd": 0.3437100155817796,
             "ratio_pct": 81.43654736201047,
             "distance_pct_from_top": -1.6352460205151242
           },
           {
             "tick": -138,
-            "debt_normal_usd": 18.281521373785502,
-            "collateral_normal_usd": 19.614697178472476,
+            "debt_normal_usd": 18.333203622567822,
+            "collateral_normal_usd": 19.677083926626093,
             "ratio_pct": 81.31457549876234,
             "distance_pct_from_top": -1.7825721622717117
           },
           {
             "tick": -139,
-            "debt_normal_usd": 494.01201904067653,
-            "collateral_normal_usd": 530.8327902161457,
+            "debt_normal_usd": 495.4086014994061,
+            "collateral_normal_usd": 532.5211635462853,
             "ratio_pct": 81.1927863192834,
             "distance_pct_from_top": -1.9296776458030185
           },
           {
             "tick": -144,
-            "debt_normal_usd": 0.4780766259536266,
-            "collateral_normal_usd": 0.5175740642942527,
+            "debt_normal_usd": 0.4794281587180156,
+            "collateral_normal_usd": 0.5192202667569351,
             "ratio_pct": 80.58657111622433,
             "distance_pct_from_top": -2.661906739976838
           },
           {
             "tick": -145,
-            "debt_normal_usd": 3810.038309465154,
-            "collateral_normal_usd": 4131.000913350801,
+            "debt_normal_usd": 3820.8093685993404,
+            "collateral_normal_usd": 4144.14002588762,
             "ratio_pct": 80.4658723077627,
             "distance_pct_from_top": -2.8076951971810593
           }
         ],
-        "danger_zone_debt_usd": 7419.713425698639,
-        "danger_zone_share_of_vault_debt": 0.6606911479148234,
-        "vault_debt_usd_in_window": 11230.229811789746
+        "danger_zone_debt_usd": 7440.689112968866,
+        "danger_zone_share_of_vault_debt": 0.6606911479148235,
+        "vault_debt_usd_in_window": 11261.977909726924
       },
       "0x3996464c0fcca8183e13ea5e5e74375e2c8744dd": {
         "vault_id": 17,
@@ -553,29 +1102,29 @@
         "ticks": [
           {
             "tick": -18456,
-            "debt_normal_usd": 1.015344403329385,
-            "collateral_normal_usd": 1.1125386547429188,
+            "debt_normal_usd": 1.0153833310749671,
+            "collateral_normal_usd": 1.112318639854392,
             "ratio_pct": 9.682774375390673e-11,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -18460,
-            "debt_normal_usd": 3.949153290369399,
-            "collateral_normal_usd": 4.35320617084863,
+            "debt_normal_usd": 3.949303472738767,
+            "collateral_normal_usd": 4.35234528375376,
             "ratio_pct": 9.624894939686062e-11,
             "distance_pct_from_top": -0.5977567323236954
           },
           {
             "tick": -18463,
-            "debt_normal_usd": 28.011733254798415,
-            "collateral_normal_usd": 31.01687894601412,
+            "debt_normal_usd": 28.012800092179464,
+            "collateral_normal_usd": 31.010745069105973,
             "ratio_pct": 9.581712524428312e-11,
             "distance_pct_from_top": -1.043728244037312
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 32.9762309484972
+        "vault_debt_usd_in_window": 32.977486895993195
       },
       "0xbc345229c1b52e4c30530c614bb487323ba38da5": {
         "vault_id": 18,
@@ -588,43 +1137,43 @@
         "ticks": [
           {
             "tick": -18451,
-            "debt_normal_usd": 2.0412362982086485,
-            "collateral_normal_usd": 2.2393311989505422,
+            "debt_normal_usd": 2.041320141548196,
+            "collateral_normal_usd": 2.238888350333992,
             "ratio_pct": 9.755613372668355e-11,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -18452,
-            "debt_normal_usd": 3.2135910383262933,
-            "collateral_normal_usd": 3.530746989723829,
+            "debt_normal_usd": 3.213722569750886,
+            "collateral_normal_usd": 3.5300487515978562,
             "ratio_pct": 9.74100186986356e-11,
             "distance_pct_from_top": -0.14977533699451762
           },
           {
             "tick": -18453,
-            "debt_normal_usd": 0.9138227426415744,
-            "collateral_normal_usd": 1.0055163586018172,
+            "debt_normal_usd": 0.9138604577707317,
+            "collateral_normal_usd": 1.0053175083698667,
             "ratio_pct": 9.726412251486329e-11,
             "distance_pct_from_top": -0.29932634747331655
           },
           {
             "tick": -18454,
-            "debt_normal_usd": 315.1859431437369,
-            "collateral_normal_usd": 347.3318676088136,
+            "debt_normal_usd": 315.19884104073293,
+            "collateral_normal_usd": 347.2631794946452,
             "ratio_pct": 9.711844484759189e-11,
             "distance_pct_from_top": -0.44865336742219153
           },
           {
             "tick": -18457,
-            "debt_normal_usd": 103.5854225129379,
-            "collateral_normal_usd": 114.6645827017885,
+            "debt_normal_usd": 103.5896615661569,
+            "collateral_normal_usd": 114.64190671181409,
             "ratio_pct": 9.668271967439511e-11,
             "distance_pct_from_top": -0.8952938364033769
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 424.9400157358513
+        "vault_debt_usd_in_window": 424.95740577595967
       },
       "0x6f72895cf6904489bcd862c941c3d02a3ee4f03e": {
         "vault_id": 21,
@@ -633,19 +1182,19 @@
         "top_tick": 3895,
         "to_tick_scanned": 3876,
         "liquidation_threshold_pct": 90.0,
-        "liquidation_tick_estimated": 4033,
+        "liquidation_tick_estimated": 4031,
         "ticks": [
           {
             "tick": 3895,
-            "debt_normal_usd": 22826.330996831464,
-            "collateral_normal_usd": 26934.208682260218,
+            "debt_normal_usd": 22827.20020871269,
+            "collateral_normal_usd": 27016.838276501257,
             "ratio_pct": 34313.45011556419,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 22826.330996831464
+        "vault_debt_usd_in_window": 22827.20020871269
       },
       "0x991416539e9da46db233bccbaea38c4f852776d4": {
         "vault_id": 24,
@@ -658,15 +1207,15 @@
         "ticks": [
           {
             "tick": -17816,
-            "debt_normal_usd": 64831.9500823142,
-            "collateral_normal_usd": 81298.06848738872,
+            "debt_normal_usd": 65030.87723933335,
+            "collateral_normal_usd": 81460.29171786127,
             "ratio_pct": 2.52702847197763e-10,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 64831.9500823142
+        "vault_debt_usd_in_window": 65030.87723933335
       },
       "0x1c6068ec051f0ac1688ca1fe76810fa9c8644278": {
         "vault_id": 27,
@@ -777,15 +1326,15 @@
         "ticks": [
           {
             "tick": 17461,
-            "debt_normal_usd": 6142.251900239344,
-            "collateral_normal_usd": 8106.323479479297,
+            "debt_normal_usd": 6154.51168141947,
+            "collateral_normal_usd": 8138.535927394846,
             "ratio_pct": 23243489390715.973,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 6142.251900239344
+        "vault_debt_usd_in_window": 6154.51168141947
       },
       "0x01c7c1c41dea58b043e700efb23dc077f12a125e": {
         "vault_id": 29,
@@ -794,26 +1343,26 @@
         "top_tick": 3839,
         "to_tick_scanned": 3836,
         "liquidation_threshold_pct": 90.0,
-        "liquidation_tick_estimated": 4033,
+        "liquidation_tick_estimated": 4031,
         "ticks": [
           {
             "tick": 3839,
-            "debt_normal_usd": 58540.78872344562,
-            "collateral_normal_usd": 75704.06020872985,
+            "debt_normal_usd": 58543.01791825077,
+            "collateral_normal_usd": 76004.88526012383,
             "ratio_pct": 31550.844195938815,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": 3836,
-            "debt_normal_usd": 21404.91744980194,
-            "collateral_normal_usd": 27805.26363444663,
+            "debt_normal_usd": 21405.732535904135,
+            "collateral_normal_usd": 27915.75300240051,
             "ratio_pct": 31409.290271003614,
             "distance_pct_from_top": -0.4486533674221804
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 79945.70617324756
+        "vault_debt_usd_in_window": 79948.75045415491
       },
       "0x69deb634edc47a35b7b05056768d957f029cbc0a": {
         "vault_id": 31,
@@ -826,15 +1375,15 @@
         "ticks": [
           {
             "tick": -17925,
-            "debt_normal_usd": 24061.244871074465,
-            "collateral_normal_usd": 35525.295825319015,
+            "debt_normal_usd": 24156.860441001936,
+            "collateral_normal_usd": 35596.18346583112,
             "ratio_pct": 2.146130810740949e-10,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 24061.244871074465
+        "vault_debt_usd_in_window": 24156.860441001936
       },
       "0xb242508306db9a52932a754d2f408ca0cb479135": {
         "vault_id": 32,
@@ -847,15 +1396,15 @@
         "ticks": [
           {
             "tick": -18359,
-            "debt_normal_usd": 22.51749510485235,
-            "collateral_normal_usd": 67.54361525100211,
+            "debt_normal_usd": 22.606972544618735,
+            "collateral_normal_usd": 67.75844530806125,
             "ratio_pct": 1.1198047729646317e-10,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 22.51749510485235
+        "vault_debt_usd_in_window": 22.606972544618735
       },
       "0x6e0cdb09eb33cd3894c905e0dff9289b95a86fff": {
         "vault_id": 33,
@@ -868,15 +1417,15 @@
         "ticks": [
           {
             "tick": -17713,
-            "debt_normal_usd": 52984.57748872278,
-            "collateral_normal_usd": 68286.12427176046,
+            "debt_normal_usd": 53195.13044317709,
+            "collateral_normal_usd": 68479.1630159738,
             "ratio_pct": 2.948888548663355e-10,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 52984.57748872278
+        "vault_debt_usd_in_window": 53195.13044317709
       },
       "0x57fed7c9b3c763999c519264931790cbca331417": {
         "vault_id": 34,
@@ -1032,7 +1581,7 @@
         "top_tick": 21411,
         "to_tick_scanned": 21392,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": 21877,
+        "liquidation_tick_estimated": 21875,
         "ticks": [
           {
             "tick": 21411,
@@ -1053,7 +1602,7 @@
         "top_tick": 21528,
         "to_tick_scanned": 21509,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": 21877,
+        "liquidation_tick_estimated": 21875,
         "ticks": [
           {
             "tick": 21528,
@@ -1249,7 +1798,7 @@
         "top_tick": -11152,
         "to_tick_scanned": -11171,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": -10898,
+        "liquidation_tick_estimated": -10900,
         "ticks": [
           {
             "tick": -11152,
@@ -1270,7 +1819,7 @@
         "top_tick": -11571,
         "to_tick_scanned": -11590,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": -10897,
+        "liquidation_tick_estimated": -10899,
         "ticks": [
           {
             "tick": -11571,
@@ -1295,15 +1844,15 @@
         "ticks": [
           {
             "tick": 4546,
-            "debt_normal_usd": 35.082716013644884,
-            "collateral_normal_usd": 60.03591433860501,
+            "debt_normal_usd": 35.07842138877275,
+            "collateral_normal_usd": 60.20563047981526,
             "ratio_pct": 91040.61863087869,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 35.082716013644884
+        "vault_debt_usd_in_window": 35.07842138877275
       },
       "0x2f3780e21caba1bedfb24e37c97917def304dffa": {
         "vault_id": 56,
@@ -1316,22 +1865,22 @@
         "ticks": [
           {
             "tick": 5,
-            "debt_normal_usd": 415.43476094637776,
-            "collateral_normal_usd": 444.3119363058705,
+            "debt_normal_usd": 415.3839058059022,
+            "collateral_normal_usd": 444.2240694792028,
             "ratio_pct": 100.75225337753204,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": 0,
-            "debt_normal_usd": 0.21038695892454765,
-            "collateral_normal_usd": 0.2267037646452273,
+            "debt_normal_usd": 0.21036120455982874,
+            "collateral_normal_usd": 0.22665893186274882,
             "ratio_pct": 100.0,
             "distance_pct_from_top": -0.7466367771579718
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 415.64514790530234
+        "vault_debt_usd_in_window": 415.59426701046203
       },
       "0xd4b34f90930645eaf53e05edd2950f93ee0d5eb7": {
         "vault_id": 57,
@@ -1340,19 +1889,19 @@
         "top_tick": 4417,
         "to_tick_scanned": 4398,
         "liquidation_threshold_pct": 82.0,
-        "liquidation_tick_estimated": 4794,
+        "liquidation_tick_estimated": 4793,
         "ticks": [
           {
             "tick": 4417,
-            "debt_normal_usd": 35.048258207050296,
-            "collateral_normal_usd": 64.32834746566108,
+            "debt_normal_usd": 35.043967800305204,
+            "collateral_normal_usd": 64.53295100228276,
             "ratio_pct": 75034.70542815169,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 35.048258207050296
+        "vault_debt_usd_in_window": 35.043967800305204
       },
       "0xe58ed61ff0c9db46c8772ff7286b6b187d4fe68f": {
         "vault_id": 59,
@@ -1361,19 +1910,19 @@
         "top_tick": 22132,
         "to_tick_scanned": 22113,
         "liquidation_threshold_pct": 90.0,
-        "liquidation_tick_estimated": 22468,
+        "liquidation_tick_estimated": 22466,
         "ticks": [
           {
             "tick": 22132,
-            "debt_normal_usd": 9613.483458833289,
-            "collateral_normal_usd": 15227.226424404378,
+            "debt_normal_usd": 9612.306631327856,
+            "collateral_normal_usd": 15273.94138474258,
             "ratio_pct": 2.5521472626232864e+16,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 9613.483458833289
+        "vault_debt_usd_in_window": 9612.306631327856
       },
       "0x81a0dd6c5ddb8474b483c31309b66d7173263cbb": {
         "vault_id": 60,
@@ -1382,19 +1931,19 @@
         "top_tick": 22232,
         "to_tick_scanned": 22213,
         "liquidation_threshold_pct": 90.0,
-        "liquidation_tick_estimated": 22468,
+        "liquidation_tick_estimated": 22466,
         "ticks": [
           {
             "tick": 22232,
-            "debt_normal_usd": 15139.612399345806,
-            "collateral_normal_usd": 20652.811201131386,
+            "debt_normal_usd": 15137.759094831428,
+            "collateral_normal_usd": 20734.87897384104,
             "ratio_pct": 2.9648388522745964e+16,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 15139.612399345806
+        "vault_debt_usd_in_window": 15137.759094831428
       },
       "0x20b32c597633f12b44cfafe0ab27408028ca0f6a": {
         "vault_id": 61,
@@ -1921,19 +2470,19 @@
         "top_tick": -11678,
         "to_tick_scanned": -11697,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": -11366,
+        "liquidation_tick_estimated": -11368,
         "ticks": [
           {
             "tick": -11678,
-            "debt_normal_usd": 11.219493124440428,
-            "collateral_normal_usd": 18.664974067277907,
+            "debt_normal_usd": 11.219919924902662,
+            "collateral_normal_usd": 18.727458185762366,
             "ratio_pct": 2.501286928848048e-06,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 11.219493124440428
+        "vault_debt_usd_in_window": 11.219919924902662
       },
       "0x888f89dd277a3e69c3607f67ded93877ed359ba7": {
         "vault_id": 89,
@@ -1942,19 +2491,19 @@
         "top_tick": -11678,
         "to_tick_scanned": -11697,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": -11366,
+        "liquidation_tick_estimated": -11368,
         "ticks": [
           {
             "tick": -11678,
-            "debt_normal_usd": 11.153841302581949,
-            "collateral_normal_usd": 18.664974067277907,
+            "debt_normal_usd": 11.15429740985792,
+            "collateral_normal_usd": 18.727458185762366,
             "ratio_pct": 2.501286928848048e-06,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 11.153841302581949
+        "vault_debt_usd_in_window": 11.15429740985792
       },
       "0x1810278703934b8e9e68cf535bdbb46d920f0470": {
         "vault_id": 90,
@@ -1963,19 +2512,19 @@
         "top_tick": 6756,
         "to_tick_scanned": 6737,
         "liquidation_threshold_pct": 85.0,
-        "liquidation_tick_estimated": 7067,
+        "liquidation_tick_estimated": 7065,
         "ticks": [
           {
             "tick": 6756,
-            "debt_normal_usd": 11.411283661669497,
-            "collateral_normal_usd": 18.664975401880994,
+            "debt_normal_usd": 11.409886757774556,
+            "collateral_normal_usd": 18.72745952483326,
             "ratio_pct": 2499440.032996303,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 11.411283661669497
+        "vault_debt_usd_in_window": 11.409886757774556
       },
       "0x7503b58bb29937e7e2980f70d3fd021b7ebea6d0": {
         "vault_id": 92,
@@ -2044,15 +2593,15 @@
         "ticks": [
           {
             "tick": -66,
-            "debt_normal_usd": 4019.1547608131473,
-            "collateral_normal_usd": 4371.850785654654,
+            "debt_normal_usd": 4031.486851047817,
+            "collateral_normal_usd": 4378.441580940022,
             "ratio_pct": 90.58098947355712,
             "distance_pct_from_top": 0.0
           }
         ],
-        "danger_zone_debt_usd": 4019.1547608131473,
+        "danger_zone_debt_usd": 4031.486851047817,
         "danger_zone_share_of_vault_debt": 1.0,
-        "vault_debt_usd_in_window": 4019.1547608131473
+        "vault_debt_usd_in_window": 4031.486851047817
       },
       "0xbee8d906bac00610d8056c88eeec5e9e9d48104c": {
         "vault_id": 95,
@@ -2180,26 +2729,26 @@
         "top_tick": 13317,
         "to_tick_scanned": 13298,
         "liquidation_threshold_pct": 90.0,
-        "liquidation_tick_estimated": 13507,
+        "liquidation_tick_estimated": 13506,
         "ticks": [
           {
             "tick": 13317,
-            "debt_normal_usd": 65.62663116285513,
-            "collateral_normal_usd": 100.05670544647862,
+            "debt_normal_usd": 65.75762027743376,
+            "collateral_normal_usd": 100.06034580241229,
             "ratio_pct": 46639027416.476326,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": 13305,
-            "debt_normal_usd": 580317.4365965463,
-            "collateral_normal_usd": 900830.6620210056,
+            "debt_normal_usd": 581475.7356871348,
+            "collateral_normal_usd": 900863.4332028059,
             "ratio_pct": 45807653096.99594,
             "distance_pct_from_top": -1.7825721622717228
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 580383.0632277091
+        "vault_debt_usd_in_window": 581541.4933074123
       },
       "0xf140ea1c1d657eaab802ff7626dc220cd4007ce7": {
         "vault_id": 101,
@@ -2208,19 +2757,19 @@
         "top_tick": -4239,
         "to_tick_scanned": -4258,
         "liquidation_threshold_pct": 88.0,
-        "liquidation_tick_estimated": -4189,
+        "liquidation_tick_estimated": -4187,
         "ticks": [
           {
             "tick": -4239,
-            "debt_normal_usd": 93.63687851857759,
-            "collateral_normal_usd": 122.5507001683667,
+            "debt_normal_usd": 93.92409982961577,
+            "collateral_normal_usd": 122.55515886435207,
             "ratio_pct": 0.1740233658083013,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 93.63687851857759
+        "vault_debt_usd_in_window": 93.92409982961577
       },
       "0x1581f8c3de000b9a1cde85caf68ec979d76a7b5e": {
         "vault_id": 102,
@@ -2229,19 +2778,19 @@
         "top_tick": -4331,
         "to_tick_scanned": -4350,
         "liquidation_threshold_pct": 88.0,
-        "liquidation_tick_estimated": -4189,
+        "liquidation_tick_estimated": -4187,
         "ticks": [
           {
             "tick": -4331,
-            "debt_normal_usd": 7020.245587523173,
-            "collateral_normal_usd": 10545.176111852501,
+            "debt_normal_usd": 7048.143242255764,
+            "collateral_normal_usd": 10545.559733601824,
             "ratio_pct": 0.1516072011500385,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 7020.245587523173
+        "vault_debt_usd_in_window": 7048.143242255764
       },
       "0x18d31f2e1374574df8309f92305008beb49d3618": {
         "vault_id": 103,
@@ -2513,15 +3062,15 @@
         "ticks": [
           {
             "tick": 5218,
-            "debt_normal_usd": 9416.717861420268,
-            "collateral_normal_usd": 12725.460705408777,
+            "debt_normal_usd": 9417.103230622197,
+            "collateral_normal_usd": 12742.587951993051,
             "ratio_pct": 249273.4584745255,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 9416.717861420268
+        "vault_debt_usd_in_window": 9417.103230622197
       },
       "0xa953ef70afc35bcc77fa9414c2d583024a113663": {
         "vault_id": 118,
@@ -2534,15 +3083,15 @@
         "ticks": [
           {
             "tick": 23568,
-            "debt_normal_usd": 19023.907183738924,
-            "collateral_normal_usd": 28583.64389461582,
+            "debt_normal_usd": 19021.578386127083,
+            "collateral_normal_usd": 28622.114731043144,
             "ratio_pct": 2.1962164608369312e+17,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 19023.907183738924
+        "vault_debt_usd_in_window": 19021.578386127083
       },
       "0x238207734adbd22037af0437ef65f13babbd1917": {
         "vault_id": 119,
@@ -2555,15 +3104,15 @@
         "ticks": [
           {
             "tick": -13204,
-            "debt_normal_usd": 573575.6572224846,
-            "collateral_normal_usd": 755324.5403360425,
+            "debt_normal_usd": 573597.4986054854,
+            "collateral_normal_usd": 756159.0371614543,
             "ratio_pct": 2.539851206348861e-07,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 573575.6572224846
+        "vault_debt_usd_in_window": 573597.4986054854
       },
       "0x3fbbb642cb0419e6c796af3ae5b32be39a44c12e": {
         "vault_id": 120,
@@ -2576,22 +3125,22 @@
         "ticks": [
           {
             "tick": -13215,
-            "debt_normal_usd": 0.1261801340143637,
-            "collateral_normal_usd": 0.1699616923330524,
+            "debt_normal_usd": 0.12618551313679158,
+            "collateral_normal_usd": 0.1701494692224812,
             "ratio_pct": 2.498318390570036e-07,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -13226,
-            "debt_normal_usd": 0.20640562053733016,
-            "collateral_normal_usd": 0.28264512589101076,
+            "debt_normal_usd": 0.20641378422594933,
+            "collateral_normal_usd": 0.28295739756719546,
             "ratio_pct": 2.457464738508441e-07,
             "distance_pct_from_top": -1.6352460205151242
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 0.33258575455169387
+        "vault_debt_usd_in_window": 0.3325992973627409
       },
       "0xb94887d3a6fb124901800b79aea69b732b71450a": {
         "vault_id": 121,
@@ -2604,15 +3153,15 @@
         "ticks": [
           {
             "tick": 4967,
-            "debt_normal_usd": 41.13012082913401,
-            "collateral_normal_usd": 79.23612529890315,
+            "debt_normal_usd": 41.12508591563088,
+            "collateral_normal_usd": 79.32366686744591,
             "ratio_pct": 171114.44704559242,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 41.13012082913401
+        "vault_debt_usd_in_window": 41.12508591563088
       },
       "0x78ec4dfb48f9dee98a1793854e94b5eaf4305516": {
         "vault_id": 123,
@@ -2772,15 +3321,15 @@
         "ticks": [
           {
             "tick": 4460,
-            "debt_normal_usd": 12.734935863359222,
-            "collateral_normal_usd": 27.250674098599582,
+            "debt_normal_usd": 12.735484441706074,
+            "collateral_normal_usd": 27.327709308342623,
             "ratio_pct": 80030.06838481032,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 12.734935863359222
+        "vault_debt_usd_in_window": 12.735484441706074
       },
       "0xc6eaa3d82b650bbf31f4fd3d58aeb94e2213c674": {
         "vault_id": 130,
@@ -2789,19 +3338,19 @@
         "top_tick": 4417,
         "to_tick_scanned": 4398,
         "liquidation_threshold_pct": 82.0,
-        "liquidation_tick_estimated": 4794,
+        "liquidation_tick_estimated": 4793,
         "ticks": [
           {
             "tick": 4417,
-            "debt_normal_usd": 12.736061337624259,
-            "collateral_normal_usd": 25.731338986264433,
+            "debt_normal_usd": 12.736609964452768,
+            "collateral_normal_usd": 25.813180400913105,
             "ratio_pct": 75034.70542815169,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 12.736061337624259
+        "vault_debt_usd_in_window": 12.736609964452768
       },
       "0xb59e3987a18e6e88a60b673585d535f2ab9ff089": {
         "vault_id": 131,
@@ -2810,19 +3359,19 @@
         "top_tick": 22349,
         "to_tick_scanned": 22330,
         "liquidation_threshold_pct": 90.0,
-        "liquidation_tick_estimated": 22468,
+        "liquidation_tick_estimated": 22466,
         "ticks": [
           {
             "tick": 22349,
-            "debt_normal_usd": 822.6988125493065,
-            "collateral_normal_usd": 1031.1294278863295,
+            "debt_normal_usd": 822.7342516562943,
+            "collateral_normal_usd": 1034.2927786168702,
             "ratio_pct": 3.533154816205339e+16,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 822.6988125493065
+        "vault_debt_usd_in_window": 822.7342516562943
       },
       "0xacb58522296b514a0796179c48f85297f0cecb87": {
         "vault_id": 133,
@@ -3080,15 +3629,15 @@
         "ticks": [
           {
             "tick": 2,
-            "debt_normal_usd": 37.828352362140095,
-            "collateral_normal_usd": 41.96237077776928,
+            "debt_normal_usd": 37.82979288610874,
+            "collateral_normal_usd": 41.97171767019554,
             "ratio_pct": 100.30022500000003,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 37.828352362140095
+        "vault_debt_usd_in_window": 37.82979288610874
       },
       "0xc8ea45f5af4eeb4dd226928d7e93440547b59c7d": {
         "vault_id": 147,
@@ -3101,15 +3650,15 @@
         "ticks": [
           {
             "tick": -8,
-            "debt_normal_usd": 366.04374833014293,
-            "collateral_normal_usd": 414.7220108490946,
+            "debt_normal_usd": 366.0587283063379,
+            "collateral_normal_usd": 414.81438794672664,
             "ratio_pct": 98.80805966646298,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 366.04374833014293
+        "vault_debt_usd_in_window": 366.0587283063379
       },
       "0x1632d655caa579e348946218c3ae760382f3411f": {
         "vault_id": 148,
@@ -3122,15 +3671,15 @@
         "ticks": [
           {
             "tick": 17510,
-            "debt_normal_usd": 10.823885725958094,
-            "collateral_normal_usd": 47.87544977387373,
+            "debt_normal_usd": 10.822560727954375,
+            "collateral_normal_usd": 47.886113772847125,
             "ratio_pct": 25014858709070.938,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 10.823885725958094
+        "vault_debt_usd_in_window": 10.822560727954375
       },
       "0x5f36cdfeb6a37f22d71d57fc4e7a0a0eedc70208": {
         "vault_id": 149,
@@ -3164,15 +3713,15 @@
         "ticks": [
           {
             "tick": -26,
-            "debt_normal_usd": 36.640867548105554,
-            "collateral_normal_usd": 41.18116153418448,
+            "debt_normal_usd": 36.64226273128574,
+            "collateral_normal_usd": 41.18298207222838,
             "ratio_pct": 96.17788126656107,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 36.640867548105554
+        "vault_debt_usd_in_window": 36.64226273128574
       },
       "0xbc4e61930ce55c80a11a0f79a3b9898f227dfca6": {
         "vault_id": 151,
@@ -3185,15 +3734,15 @@
         "ticks": [
           {
             "tick": -40,
-            "debt_normal_usd": 12148.43501568101,
-            "collateral_normal_usd": 14030.683444878727,
+            "debt_normal_usd": 12148.932178319876,
+            "collateral_normal_usd": 14031.303713759973,
             "ratio_pct": 94.18068716081204,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 12148.43501568101
+        "vault_debt_usd_in_window": 12148.932178319876
       },
       "0x13f82c0c281a3b973a7288d3ebc468495aa4eed7": {
         "vault_id": 152,
@@ -3206,15 +3755,15 @@
         "ticks": [
           {
             "tick": 18389,
-            "debt_normal_usd": 0.060131304984314106,
-            "collateral_normal_usd": 0.06937372002209592,
+            "debt_normal_usd": 0.06012394405489436,
+            "collateral_normal_usd": 0.06937678689762447,
             "ratio_pct": 93408477761489.66,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 0.060131304984314106
+        "vault_debt_usd_in_window": 0.06012394405489436
       },
       "0x23e4df0b4830c6ed5f0df8ea343c7e4a59e3482b": {
         "vault_id": 153,
@@ -3311,64 +3860,64 @@
         "ticks": [
           {
             "tick": -18485,
-            "debt_normal_usd": 23536.666054768702,
-            "collateral_normal_usd": 27044.497214987834,
+            "debt_normal_usd": 23537.562316350493,
+            "collateral_normal_usd": 27034.848598477874,
             "ratio_pct": 9.270905557163189e-11,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -18486,
-            "debt_normal_usd": 4571.4252984652585,
-            "collateral_normal_usd": 5260.6153448516425,
+            "debt_normal_usd": 4571.599375316252,
+            "collateral_normal_usd": 5258.7385245999885,
             "ratio_pct": 9.257020027122505e-11,
             "distance_pct_from_top": -0.1497753369945065
           },
           {
             "tick": -18487,
-            "debt_normal_usd": 321592.910654216,
-            "collateral_normal_usd": 370631.5108779687,
+            "debt_normal_usd": 321605.15669954714,
+            "collateral_normal_usd": 370499.2813420841,
             "ratio_pct": 9.243155294181232e-11,
             "distance_pct_from_top": -0.29932634747330544
           },
           {
             "tick": -18489,
-            "debt_normal_usd": 581046.0510102313,
-            "collateral_normal_usd": 671658.2209789203,
+            "debt_normal_usd": 581068.176861024,
+            "collateral_normal_usd": 671418.5946864266,
             "ratio_pct": 9.215488095047872e-11,
             "distance_pct_from_top": -0.5977567323237065
           },
           {
             "tick": -18491,
-            "debt_normal_usd": 410482.22738997714,
-            "collateral_normal_usd": 475920.09916109225,
+            "debt_normal_usd": 410497.85828275455,
+            "collateral_normal_usd": 475750.30600540206,
             "ratio_pct": 9.187903711131128e-11,
             "distance_pct_from_top": -0.8952938364033769
           },
           {
             "tick": -18492,
-            "debt_normal_usd": 74098.51117452314,
-            "collateral_normal_usd": 86039.94493709334,
+            "debt_normal_usd": 74101.33279761559,
+            "collateral_normal_usd": 86009.2486210688,
             "ratio_pct": 9.17414249738505e-11,
             "distance_pct_from_top": -1.043728244037334
           },
           {
             "tick": -18496,
-            "debt_normal_usd": 235164.1481029585,
-            "collateral_normal_usd": 274704.37015420577,
+            "debt_normal_usd": 235173.10299871344,
+            "collateral_normal_usd": 274606.3643713599,
             "ratio_pct": 9.119303442973962e-11,
             "distance_pct_from_top": -1.6352460205151242
           },
           {
             "tick": -18499,
-            "debt_normal_usd": 0.010783956061516511,
-            "collateral_normal_usd": 0.01265421745693888,
+            "debt_normal_usd": 0.010784295184214917,
+            "collateral_normal_usd": 0.012649702834592417,
             "ratio_pct": 9.078389380991611e-11,
             "distance_pct_from_top": -2.0765628016006343
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 1650491.950469096
+        "vault_debt_usd_in_window": 1650554.8001156165
       },
       "0xbbe29582232cf6450d71a3b53535ce58035fabe2": {
         "vault_id": 161,
@@ -3381,64 +3930,71 @@
         "ticks": [
           {
             "tick": -18483,
-            "debt_normal_usd": 324940.5602059818,
-            "collateral_normal_usd": 373891.03882098733,
+            "debt_normal_usd": 324953.8580859775,
+            "collateral_normal_usd": 373757.6463891955,
             "ratio_pct": 9.298739133372182e-11,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -18487,
-            "debt_normal_usd": 327764.66431110364,
-            "collateral_normal_usd": 379408.51838100917,
+            "debt_normal_usd": 327778.0777639341,
+            "collateral_normal_usd": 379273.1574879828,
             "ratio_pct": 9.243155294181232e-11,
             "distance_pct_from_top": -0.5977567323236954
           },
           {
             "tick": -18488,
-            "debt_normal_usd": 65.13256263803888,
-            "collateral_normal_usd": 75.50819190296986,
+            "debt_normal_usd": 65.1352281397578,
+            "collateral_normal_usd": 75.48125298148646,
             "ratio_pct": 9.229311327190446e-11,
             "distance_pct_from_top": -0.7466367771579718
           },
           {
             "tick": -18490,
-            "debt_normal_usd": 39022.11627480001,
-            "collateral_normal_usd": 45374.16286864744,
+            "debt_normal_usd": 39023.7132179617,
+            "collateral_normal_usd": 45357.974810370746,
             "ratio_pct": 9.201685566697825e-11,
             "distance_pct_from_top": -1.043728244037323
           },
           {
             "tick": -18491,
-            "debt_normal_usd": 78548.61676987958,
-            "collateral_normal_usd": 91471.81618346974,
+            "debt_normal_usd": 78551.8312964475,
+            "collateral_normal_usd": 91439.18194853433,
             "ratio_pct": 9.187903711131128e-11,
             "distance_pct_from_top": -1.1919403335370227
           },
           {
             "tick": -18492,
-            "debt_normal_usd": 90595.16698884382,
-            "collateral_normal_usd": 105658.57375814547,
+            "debt_normal_usd": 90598.8745090194,
+            "collateral_normal_usd": 105620.87813928898,
             "ratio_pct": 9.17414249738505e-11,
             "distance_pct_from_top": -1.3399304378802213
           },
           {
+            "tick": -18494,
+            "debt_normal_usd": 799826.3529031037,
+            "collateral_normal_usd": 935243.26182974,
+            "ratio_pct": 9.146681871735631e-11,
+            "distance_pct_from_top": -1.6352460205151242
+          },
+          {
             "tick": -18495,
-            "debt_normal_usd": 15.27561407286143,
-            "collateral_normal_usd": 17.89580622448076,
+            "debt_normal_usd": 15.276239230895918,
+            "collateral_normal_usd": 17.889421569960327,
             "ratio_pct": 9.132982398138422e-11,
             "distance_pct_from_top": -1.7825721622717339
           },
           {
             "tick": -18498,
-            "debt_normal_usd": 17612.143147096947,
-            "collateral_normal_usd": 20726.102548489438,
+            "debt_normal_usd": 17612.863907113373,
+            "collateral_normal_usd": 20718.70813425253,
             "ratio_pct": 9.092006965063098e-11,
             "distance_pct_from_top": -2.223227959661156
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 878563.6758744167
+        "vault_debt_usd_in_window": 1678425.9831509283
       },
       "0x767dd0dec9f68bb85028708066337a758e06ad7b": {
         "vault_id": 162,
@@ -3451,120 +4007,120 @@
         "ticks": [
           {
             "tick": -49,
-            "debt_normal_usd": 1018236.1428189626,
-            "collateral_normal_usd": 1169459.2910167964,
+            "debt_normal_usd": 1018111.4961910143,
+            "collateral_normal_usd": 1169042.065134084,
             "ratio_pct": 92.91873146693959,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -50,
-            "debt_normal_usd": 2015807.6457749656,
-            "collateral_normal_usd": 2318657.7144947937,
+            "debt_normal_usd": 2015560.8821657477,
+            "collateral_normal_usd": 2317830.4911625506,
             "ratio_pct": 92.77956212375395,
             "distance_pct_from_top": -0.14977533699451762
           },
           {
             "tick": -51,
-            "debt_normal_usd": 3034865.8615795574,
-            "collateral_normal_usd": 3496052.998852785,
+            "debt_normal_usd": 3034494.350708932,
+            "collateral_normal_usd": 3494805.718327794,
             "ratio_pct": 92.64060122192106,
             "distance_pct_from_top": -0.29932634747331655
           },
           {
             "tick": -52,
-            "debt_normal_usd": 752126.3768324961,
-            "collateral_normal_usd": 867721.3444892669,
+            "debt_normal_usd": 752034.3058356806,
+            "collateral_normal_usd": 867411.7691097015,
             "ratio_pct": 92.50184844924718,
             "distance_pct_from_top": -0.44865336742219153
           },
           {
             "tick": -53,
-            "debt_normal_usd": 69660.92409393223,
-            "collateral_normal_usd": 80487.72385056691,
+            "debt_normal_usd": 69652.39660318337,
+            "collateral_normal_usd": 80459.00839044871,
             "ratio_pct": 92.36330349400617,
             "distance_pct_from_top": -0.5977567323236954
           },
           {
             "tick": -54,
-            "debt_normal_usd": 386249.53221716953,
-            "collateral_normal_usd": 446950.404548939,
+            "debt_normal_usd": 386202.249764983,
+            "collateral_normal_usd": 446790.946858963,
             "ratio_pct": 92.22496604493877,
             "distance_pct_from_top": -0.7466367771579718
           },
           {
             "tick": -55,
-            "debt_normal_usd": 484007.48276597395,
-            "collateral_normal_usd": 560911.5692481751,
+            "debt_normal_usd": 483948.233346226,
+            "collateral_normal_usd": 560711.4538389422,
             "ratio_pct": 92.08683579125187,
             "distance_pct_from_top": -0.8952938364033769
           },
           {
             "tick": -56,
-            "debt_normal_usd": 199464.80398084118,
-            "collateral_normal_usd": 231504.56010443,
+            "debt_normal_usd": 199440.38664367842,
+            "collateral_normal_usd": 231421.96663992602,
             "ratio_pct": 91.94891242261795,
             "distance_pct_from_top": -1.043728244037323
           },
           {
             "tick": -57,
-            "debt_normal_usd": 60655.24401778375,
-            "collateral_normal_usd": 70503.80945448,
+            "debt_normal_usd": 60647.81895073274,
+            "collateral_normal_usd": 70478.65593749983,
             "ratio_pct": 91.81119562917418,
             "distance_pct_from_top": -1.1919403335370227
           },
           {
             "tick": -58,
-            "debt_normal_usd": 1287105.893424221,
-            "collateral_normal_usd": 1498336.8533487404,
+            "debt_normal_usd": 1286948.3333036548,
+            "collateral_normal_usd": 1497802.294411084,
             "ratio_pct": 91.67368510152188,
             "distance_pct_from_top": -1.3399304378802102
           },
           {
             "tick": -59,
-            "debt_normal_usd": 2183980.5195887648,
-            "collateral_normal_usd": 2546213.9704185645,
+            "debt_normal_usd": 2183713.169220983,
+            "collateral_normal_usd": 2545305.5622511813,
             "ratio_pct": 91.5363805307258,
             "distance_pct_from_top": -1.4876988895458965
           },
           {
             "tick": -60,
-            "debt_normal_usd": 617865.5694785299,
-            "collateral_normal_usd": 721424.82848739,
+            "debt_normal_usd": 617789.9339196235,
+            "collateral_normal_usd": 721167.4470520649,
             "ratio_pct": 91.39928160831332,
             "distance_pct_from_top": -1.6352460205151242
           },
           {
             "tick": -62,
-            "debt_normal_usd": 4382.7755524443555,
-            "collateral_normal_usd": 5132.727734526622,
+            "debt_normal_usd": 4382.239038201055,
+            "collateral_normal_usd": 5130.896540507122,
             "ratio_pct": 91.1256994770583,
             "distance_pct_from_top": -1.9296776458030296
           },
           {
             "tick": -63,
-            "debt_normal_usd": 290668.4867391337,
-            "collateral_normal_usd": 340916.4053383186,
+            "debt_normal_usd": 290632.9047702767,
+            "collateral_normal_usd": 340794.7772070609,
             "ratio_pct": 90.98921565357794,
             "distance_pct_from_top": -2.0765628016006343
           },
           {
             "tick": -64,
-            "debt_normal_usd": 72404.39849478175,
-            "collateral_normal_usd": 85048.34257663679,
+            "debt_normal_usd": 72395.53516363344,
+            "collateral_normal_usd": 85018.00003279853,
             "ratio_pct": 90.85293624920413,
             "distance_pct_from_top": -2.223227959661145
           },
           {
             "tick": -68,
-            "debt_normal_usd": 1408946.0444926443,
-            "collateral_normal_usd": 1664941.893430283,
+            "debt_normal_usd": 1408773.5693996653,
+            "collateral_normal_usd": 1664347.8951128668,
             "ratio_pct": 90.30985670626075,
             "distance_pct_from_top": -2.8076951971810704
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 13886427.701852202
+        "vault_debt_usd_in_window": 13884727.805026216
       },
       "0xc8c9ef21613eb49f6959252154ee8632e40a67ce": {
         "vault_id": 163,
@@ -3745,22 +4301,22 @@
         "ticks": [
           {
             "tick": -64,
-            "debt_normal_usd": 6328531.939156143,
-            "collateral_normal_usd": 7730909.835487173,
+            "debt_normal_usd": 6328772.925479832,
+            "collateral_normal_usd": 7732131.707120835,
             "ratio_pct": 90.85293624920413,
             "distance_pct_from_top": 0.0
           },
           {
             "tick": -81,
-            "debt_normal_usd": 9181786.428486517,
-            "collateral_normal_usd": 11505911.528967418,
+            "debt_normal_usd": 9182136.064859496,
+            "collateral_normal_usd": 11507730.040270206,
             "ratio_pct": 88.56716758944329,
             "distance_pct_from_top": -2.5158996000868017
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 15510318.36764266
+        "vault_debt_usd_in_window": 15510908.990339328
       },
       "0x21b204f9e2e0371085c7774d43e0cc7954a20f64": {
         "vault_id": 166,
@@ -3773,15 +4329,15 @@
         "ticks": [
           {
             "tick": -50,
-            "debt_normal_usd": 10594583.178547347,
-            "collateral_normal_usd": 12726784.171457058,
+            "debt_normal_usd": 10595016.751663575,
+            "collateral_normal_usd": 12728795.641891684,
             "ratio_pct": 92.77956212375395,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 10594583.178547347
+        "vault_debt_usd_in_window": 10595016.751663575
       },
       "0x46a719593378079f242fab86f0d7dea50d84f28b": {
         "vault_id": 167,
@@ -3885,15 +4441,15 @@
         "ticks": [
           {
             "tick": -18462,
-            "debt_normal_usd": 11421997.2736515,
-            "collateral_normal_usd": 13003636.924840799,
+            "debt_normal_usd": 11422432.215788981,
+            "collateral_normal_usd": 13003799.666133747,
             "ratio_pct": 9.596085093214954e-11,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 11421997.2736515
+        "vault_debt_usd_in_window": 11422432.215788981
       },
       "0x4aff5c338453d0ef0165900ca174cce3e9c46dff": {
         "vault_id": 172,
@@ -3906,15 +4462,15 @@
         "ticks": [
           {
             "tick": -18459,
-            "debt_normal_usd": 19968739.18865329,
-            "collateral_normal_usd": 22696223.67202112,
+            "debt_normal_usd": 19969556.3900702,
+            "collateral_normal_usd": 22696507.71661624,
             "ratio_pct": 9.639332282095589e-11,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 19968739.18865329
+        "vault_debt_usd_in_window": 19969556.3900702
       },
       "0x1d3fadd621946c104d72bc2d01a79acdf9719eba": {
         "vault_id": 173,
@@ -4039,15 +4595,15 @@
         "ticks": [
           {
             "tick": -553,
-            "debt_normal_usd": 10.313457138945648,
-            "collateral_normal_usd": 25.908707650966257,
+            "debt_normal_usd": 10.31219462468023,
+            "collateral_normal_usd": 25.909031899990282,
             "ratio_pct": 43.65385914820513,
             "distance_pct_from_top": 0.0
           }
         ],
         "danger_zone_debt_usd": 0.0,
         "danger_zone_share_of_vault_debt": 0.0,
-        "vault_debt_usd_in_window": 10.313457138945648
+        "vault_debt_usd_in_window": 10.31219462468023
       },
       "0x1449fa85260fd18edb742f9e2dfb2f2bade65c84": {
         "vault_id": 180,
@@ -4116,335 +4672,335 @@
     "collateral_concentration": [
       {
         "asset": "wstETH",
-        "usd": 78830011.15076326,
-        "share": 0.1823664524067893
+        "usd": 79311482.40378292,
+        "share": 0.18255830996403086
       },
       {
         "asset": "sUSDai",
-        "usd": 78026228.28102916,
-        "share": 0.18050696985288717
+        "usd": 78027204.78393736,
+        "share": 0.17960217366827994
       },
       {
         "asset": "ETH",
-        "usd": 75389236.76944636,
-        "share": 0.17440651673897795
+        "usd": 75186942.08482884,
+        "share": 0.17306448779370098
       },
       {
         "asset": "PST",
-        "usd": 55731828.33936133,
-        "share": 0.12893079262611626
+        "usd": 55740636.7644483,
+        "share": 0.1283031931269418
       },
       {
         "asset": "reUSD",
-        "usd": 41279045.845084704,
-        "share": 0.0954955230833102
+        "usd": 42888705.606259815,
+        "share": 0.09872075738241648
       },
       {
         "asset": "USDT",
-        "usd": 27839805.265269585,
-        "share": 0.06440499560774082
+        "usd": 27890662.96418525,
+        "share": 0.06419842550156633
       },
       {
         "asset": "USDC",
-        "usd": 23825000.522862017,
-        "share": 0.05511709005894486
+        "usd": 23880815.473100673,
+        "share": 0.054968602038438195
       },
       {
         "asset": "WBTC",
-        "usd": 16773368.481289316,
-        "share": 0.03880374568252196
+        "usd": 16913073.948417317,
+        "share": 0.03893033017086153
       },
       {
         "asset": "cbBTC",
-        "usd": 9364779.767855618,
-        "share": 0.021664612739537452
+        "usd": 9321220.189297667,
+        "share": 0.02145548353134327
       },
       {
         "asset": "osETH",
-        "usd": 8856823.625519259,
-        "share": 0.020489499882088324
+        "usd": 8894448.070845934,
+        "share": 0.02047314409797263
       },
       {
         "asset": "weETH",
-        "usd": 7782645.2392201545,
-        "share": 0.018004480551230082
+        "usd": 7875602.486152771,
+        "share": 0.0181279763817905
       },
       {
         "asset": "PAXG",
-        "usd": 2719984.960874049,
-        "share": 0.006292451322450652
+        "usd": 2740336.4684580276,
+        "share": 0.006307676760693567
       },
       {
         "asset": "GHO",
-        "usd": 1906053.5066955588,
-        "share": 0.004409490891087156
+        "usd": 1854034.6595183136,
+        "share": 0.0042675968699364105
       },
       {
         "asset": "XAUt",
-        "usd": 1297747.4441281776,
-        "share": 0.0030022271220158554
+        "usd": 1285095.6527059264,
+        "share": 0.002958019234916319
       },
       {
         "asset": "LBTC",
-        "usd": 1059388.5277899532,
-        "share": 0.0024508042649393244
+        "usd": 1053507.3542433097,
+        "share": 0.0024249518013820756
       },
       {
         "asset": "USDe",
-        "usd": 657985.38400803,
-        "share": 0.001522192607426792
+        "usd": 658037.2375035365,
+        "share": 0.0015146629760423613
       },
       {
         "asset": "eBTC",
-        "usd": 633046.3397869167,
-        "share": 0.0014644982730657034
+        "usd": 634249.4438182737,
+        "share": 0.00145990849054623
       },
       {
         "asset": "sUSDe",
-        "usd": 168373.1939475715,
-        "share": 0.0003895169062185475
+        "usd": 168354.8973251108,
+        "share": 0.00038751747664187173
       },
       {
         "asset": "syrupUSDC",
-        "usd": 68187.72072145772,
-        "share": 0.0001577464286018531
+        "usd": 68202.90916954972,
+        "share": 0.00015698871657995168
       }
     ],
     "debt_pool_sizes": [
       {
         "asset": "USDC",
-        "usd": 118485419.38623196,
-        "share": 0.34674373367031486
+        "usd": 118542543.7709403,
+        "share": 0.34525707787147525
       },
       {
         "asset": "USDT",
-        "usd": 97873699.69562536,
-        "share": 0.2864242050742304
+        "usd": 99164329.9619537,
+        "share": 0.2888177164301739
       },
       {
         "asset": "ETH",
-        "usd": 65020142.80392639,
-        "share": 0.19027933729228347
+        "usd": 65382130.0598844,
+        "share": 0.19042651230015334
       },
       {
         "asset": "wstETH",
-        "usd": 29086302.055329032,
-        "share": 0.08512011879243328
+        "usd": 28937530.79029081,
+        "share": 0.08428102690943627
       },
       {
         "asset": "GHO",
-        "usd": 20677322.453158446,
-        "share": 0.060511512951156574
+        "usd": 20722938.486442484,
+        "share": 0.06035589383474482
       },
       {
         "asset": "WBTC",
-        "usd": 8821849.365254942,
-        "share": 0.025816855800748793
+        "usd": 8782109.379549801,
+        "share": 0.02557803574546144
       },
       {
         "asset": "USDtb",
-        "usd": 955877.8441001567,
-        "share": 0.0027973454819414973
+        "usd": 955919.0305882964,
+        "share": 0.0027841296523919753
       },
       {
         "asset": "cbBTC",
-        "usd": 788285.1616165658,
-        "share": 0.0023068909368910667
+        "usd": 858229.4804805748,
+        "share": 0.0024996072561631276
       }
     ],
     "lender_pool_attribution": {
       "USDC": {
-        "ETH": 50195938.66143133,
-        "wstETH": 32463521.467686504,
-        "sUSDe": 36308587.63927938,
-        "weETH": 29593424.09640321,
-        "WBTC": 33036746.9681349,
-        "cbBTC": 30751085.44139967,
-        "GHO": 2122323.9863250726,
-        "USDC": 44710102.35933601,
-        "tBTC": 11.203326687667388,
-        "USDT": 81663636.48073046,
-        "USDe": 11361186.186684638,
-        "LBTC": 7.113715043841889,
-        "XAUt": 96231.98676291064,
-        "PAXG": 747142.2041812135,
-        "USDtb": 26.282420345411804,
-        "syrupUSDC": 56056.815096991726,
-        "syrupUSDT": 62.90549195141437,
-        "reUSD": 48532706.42002147,
-        "PST": 62774827.801677406,
-        "sUSDai": 69613237.21395889,
-        "USDai": 0.0025820918133617854
+        "ETH": 49698126.77777895,
+        "wstETH": 31977895.4293139,
+        "sUSDe": 35695924.91497625,
+        "weETH": 29107688.70261485,
+        "WBTC": 32552250.341367636,
+        "cbBTC": 30262411.75098704,
+        "GHO": 2048532.7998456792,
+        "USDC": 44138918.46171956,
+        "tBTC": 11.203752979744234,
+        "USDT": 80371169.92006585,
+        "USDe": 11163054.111463208,
+        "LBTC": 7.113985736811067,
+        "XAUt": 95803.74831160188,
+        "PAXG": 749102.2102632319,
+        "USDtb": 26.28285310787823,
+        "syrupUSDC": 56067.829626435356,
+        "syrupUSDT": 62.907888033461376,
+        "reUSD": 48342760.31072506,
+        "PST": 61993228.80382168,
+        "sUSDai": 68886191.69293995,
+        "USDai": 0.002582264343884934
       },
       "USDT": {
-        "ETH": 23537975.651848488,
-        "wstETH": 14209624.299649142,
-        "sUSDe": 15470809.124440104,
-        "weETH": 13113961.253558839,
-        "WBTC": 15274760.973005557,
-        "cbBTC": 13218911.172108116,
-        "tBTC": 1.99894071169e-06,
-        "USDT": 54985765.661195226,
-        "USDe": 4660242.450629296,
-        "LBTC": 7.4540599085955686,
-        "XAUt": 613653.5971453801,
-        "PAXG": 760234.6025826294,
-        "USDtb": 30667.318929302564,
-        "syrupUSDC": 376.15022865530915,
-        "syrupUSDT": 12180.998277352437,
-        "reUSD": 25598174.009463098,
-        "PST": 36043701.457701415,
-        "USDC": 14442047.75029346,
-        "sUSDai": 44559392.59368488
+        "ETH": 24025955.30699293,
+        "wstETH": 14697222.010377502,
+        "sUSDe": 16059949.952813767,
+        "weETH": 13601514.102941448,
+        "WBTC": 15762571.648807537,
+        "cbBTC": 13706298.964993266,
+        "tBTC": 1.999010093416e-06,
+        "USDT": 56404043.01830855,
+        "USDe": 4835155.672478113,
+        "LBTC": 7.45436461063088,
+        "XAUt": 606303.2286446262,
+        "PAXG": 767641.2242095207,
+        "USDtb": 30667.911513858857,
+        "syrupUSDC": 376.16563038467984,
+        "syrupUSDT": 12181.49704690917,
+        "reUSD": 27024039.36123735,
+        "PST": 36830630.23153113,
+        "USDC": 14993474.009526476,
+        "sUSDai": 45290622.78569419
       },
       "ETH": {
-        "wstETH": 58731495.53634706,
-        "WBTC": 11449.344191902434,
-        "cbBTC": 6159.718182120004,
-        "ETH": 5614070.758966804,
-        "USDC": 656967.4462385105
+        "wstETH": 59020147.372547194,
+        "WBTC": 11472.196889125118,
+        "cbBTC": 6172.012875356026,
+        "ETH": 5685585.898928962,
+        "USDC": 658752.5786437675
       },
       "wstETH": {
-        "weETH": 3347111.7825587504,
-        "wstETH": 5571113.850751056,
-        "ETH": 11897748.42683843,
-        "osETH": 8270327.995180796
+        "weETH": 3386054.0247454727,
+        "wstETH": 5651105.059423268,
+        "ETH": 11594866.53817266,
+        "osETH": 8305505.167949409
       },
       "WBTC": {
-        "ETH": 414125.0513430423,
-        "wstETH": 223.94065711967033,
-        "weETH": 38.70436594950363,
-        "WBTC": 224978.96614525688,
-        "cbBTC": 4639504.041037172,
-        "eBTC": 566652.376795094,
-        "LBTC": 730279.4276552339,
-        "USDC": 2246046.8572560744
+        "ETH": 415395.7340151462,
+        "wstETH": 224.62804089506622,
+        "weETH": 38.82308753555813,
+        "WBTC": 291138.6906934069,
+        "cbBTC": 4530631.779996852,
+        "eBTC": 567679.7238201329,
+        "LBTC": 724061.4729641248,
+        "USDC": 2252938.5269317064
       },
       "cbBTC": {
-        "ETH": 24069.747127955274,
-        "weETH": 21.869623971926057,
-        "wstETH": 53247.02840188905,
-        "WBTC": 13838.154159239575,
-        "cbBTC": 430320.6451970981,
-        "USDC": 186788.9262511498,
-        "LBTC": 79998.79085526208
+        "ETH": 24165.396483176108,
+        "weETH": 21.956526975681562,
+        "wstETH": 53458.624253684524,
+        "WBTC": 23764.844374942873,
+        "cbBTC": 487696.8939817058,
+        "USDC": 187531.19763913896,
+        "LBTC": 81590.56722095082
       },
       "GHO": {
-        "ETH": 145253.98142497387,
-        "wstETH": 7.268025330772611,
-        "sUSDe": 2260208.9813593104,
-        "weETH": 35.01342023440095,
-        "WBTC": 9627.768956638844,
-        "cbBTC": 24319.92910984178,
-        "GHO": 5678021.00461822,
-        "USDC": 3268158.715446515,
-        "tBTC": 11.404366090702048,
-        "LBTC": 5.283007375111068,
-        "XAUt": 19015.42405805891,
-        "PAXG": 53.26795579229628,
-        "USDe": 2271236.1435843376,
-        "USDtb": 32.42561509961492,
-        "syrupUSDC": 10.680258018351212,
-        "syrupUSDT": 26.80706062184833,
-        "reUSD": 20470084.990650065,
-        "sUSDai": 10.29945345750372
+        "ETH": 145236.2038468733,
+        "wstETH": 7.2671357999887585,
+        "sUSDe": 2284325.7395580206,
+        "weETH": 35.009134955562615,
+        "WBTC": 9626.590617753523,
+        "cbBTC": 24316.952603208996,
+        "GHO": 5702158.394870487,
+        "USDC": 3338387.192140491,
+        "tBTC": 11.402970314786815,
+        "LBTC": 5.282360789900148,
+        "XAUt": 19013.04424658325,
+        "PAXG": 53.31395749403153,
+        "USDe": 2295544.1660242425,
+        "USDtb": 32.42094556613716,
+        "syrupUSDC": 10.678950865740367,
+        "syrupUSDT": 26.803779716160403,
+        "reUSD": 20515726.387646258,
+        "sUSDai": 10.298192911414466
       },
       "USDtb": {
-        "ETH": 766868.3550675466,
-        "wstETH": 6317.05868959853,
-        "weETH": 2.3932177351944656e-12,
-        "WBTC": 65771.59342739005,
-        "cbBTC": 116920.83691562137
+        "ETH": 766901.3975892513,
+        "wstETH": 6317.330876535807,
+        "weETH": 2.3933209820705455e-12,
+        "WBTC": 65774.42736790802,
+        "cbBTC": 116925.87475460114
       }
     },
     "lender_pool_concentrations": [
       {
         "debt_asset": "ETH",
         "collateral_asset": "wstETH",
-        "share": 0.9032815525099158,
-        "usd": 58731495.53634706,
-        "pool_total_usd": 65020142.80392639
+        "share": 0.9026953896804802,
+        "usd": 59020147.372547194,
+        "pool_total_usd": 65382130.05988441
       },
       {
         "debt_asset": "USDtb",
         "collateral_asset": "ETH",
-        "share": 0.802266063389575,
-        "usd": 766868.3550675466,
-        "pool_total_usd": 955877.8441001567
+        "share": 0.8022660633895751,
+        "usd": 766901.3975892513,
+        "pool_total_usd": 955919.0305882964
       },
       {
         "debt_asset": "GHO",
         "collateral_asset": "reUSD",
-        "share": 0.5994849592666183,
-        "usd": 20470084.990650065,
-        "pool_total_usd": 34146119.388369985
+        "share": 0.5975246520397861,
+        "usd": 20515726.387646258,
+        "pool_total_usd": 34334527.14898233
       },
       {
         "debt_asset": "cbBTC",
         "collateral_asset": "cbBTC",
-        "share": 0.5458946408614663,
-        "usd": 430320.6451970981,
-        "pool_total_usd": 788285.1616165658
+        "share": 0.5682593118435114,
+        "usd": 487696.8939817058,
+        "pool_total_usd": 858229.4804805749
       },
       {
         "debt_asset": "WBTC",
         "collateral_asset": "cbBTC",
-        "share": 0.5259105941334666,
-        "usd": 4639504.041037172,
-        "pool_total_usd": 8821849.365254942
+        "share": 0.5158933445473788,
+        "usd": 4530631.779996852,
+        "pool_total_usd": 8782109.379549801
       },
       {
         "debt_asset": "wstETH",
         "collateral_asset": "ETH",
-        "share": 0.4090498821131024,
-        "usd": 11897748.42683843,
-        "pool_total_usd": 29086302.055329036
+        "share": 0.4006861062956691,
+        "usd": 11594866.53817266,
+        "pool_total_usd": 28937530.79029081
       },
       {
         "debt_asset": "wstETH",
         "collateral_asset": "osETH",
-        "share": 0.2843375544766287,
-        "usd": 8270327.995180796,
-        "pool_total_usd": 29086302.055329036
+        "share": 0.2870149919887461,
+        "usd": 8305505.167949409,
+        "pool_total_usd": 28937530.79029081
       },
       {
         "debt_asset": "WBTC",
         "collateral_asset": "USDC",
-        "share": 0.25460045442423695,
-        "usd": 2246046.8572560744,
-        "pool_total_usd": 8821849.365254942
+        "share": 0.2565372884307209,
+        "usd": 2252938.5269317064,
+        "pool_total_usd": 8782109.379549801
       },
       {
         "debt_asset": "cbBTC",
         "collateral_asset": "USDC",
-        "share": 0.2369560348796808,
-        "usd": 186788.9262511498,
-        "pool_total_usd": 788285.1616165658
+        "share": 0.21850938694640137,
+        "usd": 187531.19763913896,
+        "pool_total_usd": 858229.4804805749
       }
     ],
     "smart_supply_pools": [
       {
         "dex_addr": "0x0b1a513ee24972daef112bc777a5610d4325c9e7",
         "label": "wstETH/ETH",
-        "supply_usd": 26978761.641018517,
+        "supply_usd": 27040896.841678105,
         "contributing_vault_ids": [
           44
         ],
         "supply_legs": [
           {
             "sym": "wstETH",
-            "usd": 9783714.159169259
+            "usd": 10069997.713501336
           },
           {
             "sym": "ETH",
-            "usd": 17195047.481849257
+            "usd": 16970899.12817677
           }
         ]
       },
       {
         "dex_addr": "0x3c0441b42195f4ad6aa9a0978e06096ea616cda7",
         "label": "WBTC/cbBTC",
-        "supply_usd": 3967956.314270781,
+        "supply_usd": 3983489.428673734,
         "contributing_vault_ids": [
           51,
           52,
@@ -4453,72 +5009,72 @@
         "supply_legs": [
           {
             "sym": "WBTC",
-            "usd": 254464.83902134097
+            "usd": 333978.61462229333
           },
           {
             "sym": "cbBTC",
-            "usd": 3713491.47524944
+            "usd": 3649510.8140514405
           }
         ]
       },
       {
         "dex_addr": "0xde632c3a214d5f14c1d8ddf0b92f8bcd188fee45",
         "label": "GHO/USDC",
-        "supply_usd": 6629000.242706277,
+        "supply_usd": 6628974.789380353,
         "contributing_vault_ids": [
           61
         ],
         "supply_legs": [
           {
             "sym": "GHO",
-            "usd": 1803485.75419402
+            "usd": 1751494.6327561773
           },
           {
             "sym": "USDC",
-            "usd": 4825514.488512257
+            "usd": 4877480.156624176
           }
         ]
       },
       {
         "dex_addr": "0x86f874212335af27c41cdb855c2255543d1499ce",
         "label": "weETH/ETH",
-        "supply_usd": 7592408.572238386,
+        "supply_usd": 7611014.269294846,
         "contributing_vault_ids": [
           74
         ],
         "supply_legs": [
           {
             "sym": "weETH",
-            "usd": 2866707.4242771533
+            "usd": 2944028.978667124
           },
           {
             "sym": "ETH",
-            "usd": 4725701.147961232
+            "usd": 4666985.290627722
           }
         ]
       },
       {
         "dex_addr": "0x836951eb21f3df98273517b7249dceff270d34bf",
         "label": "USDC/ETH",
-        "supply_usd": 640341.1960722059,
+        "supply_usd": 641416.3028867227,
         "contributing_vault_ids": [
           77
         ],
         "supply_legs": [
           {
             "sym": "USDC",
-            "usd": 111467.61178757646
+            "usd": 114629.45409329703
           },
           {
             "sym": "ETH",
-            "usd": 528873.5842846294
+            "usd": 526786.8487934257
           }
         ]
       },
       {
         "dex_addr": "0x1dd125c32e4b5086c63cc13b3ca02c4a2a61fa9b",
         "label": "sUSDe/USDT",
-        "supply_usd": 201461.03185997193,
+        "supply_usd": 201458.90617523246,
         "contributing_vault_ids": [
           92,
           98,
@@ -4527,18 +5083,18 @@
         "supply_legs": [
           {
             "sym": "sUSDe",
-            "usd": 42200.8779124348
+            "usd": 42192.532295489225
           },
           {
             "sym": "USDT",
-            "usd": 159260.15394753712
+            "usd": 159266.37387974325
           }
         ]
       },
       {
         "dex_addr": "0xf063bd202e45d6b2843102cb4ece339026645d4a",
         "label": "USDe/USDT",
-        "supply_usd": 1688792.162344284,
+        "supply_usd": 1688882.1857023041,
         "contributing_vault_ids": [
           93,
           99,
@@ -4547,36 +5103,36 @@
         "supply_legs": [
           {
             "sym": "USDe",
-            "usd": 605447.0549894328
+            "usd": 605494.7681254817
           },
           {
             "sym": "USDT",
-            "usd": 1083345.1073548512
+            "usd": 1083387.4175768225
           }
         ]
       },
       {
         "dex_addr": "0x5d538ae12f9539ac457cd5fdbdec02d5779f0971",
         "label": "eBTC/cbBTC",
-        "supply_usd": 2382441.0100823315,
+        "supply_usd": 2390559.4672596846,
         "contributing_vault_ids": [
           96
         ],
         "supply_legs": [
           {
             "sym": "eBTC",
-            "usd": 546613.7629427457
+            "usd": 547686.5653128849
           },
           {
             "sym": "cbBTC",
-            "usd": 1835827.2471395857
+            "usd": 1842872.9019467998
           }
         ]
       },
       {
         "dex_addr": "0xc8f989e9b7ece1b4d092ae4db7faf1294146bda4",
         "label": "LBTC/cbBTC",
-        "supply_usd": 423604.5098842074,
+        "supply_usd": 425238.6506179534,
         "contributing_vault_ids": [
           97,
           114
@@ -4584,36 +5140,36 @@
         "supply_legs": [
           {
             "sym": "LBTC",
-            "usd": 109891.83851983621
+            "usd": 112065.44587073587
           },
           {
             "sym": "cbBTC",
-            "usd": 313712.6713643712
+            "usd": 313173.20474721753
           }
         ]
       },
       {
         "dex_addr": "0xe0cc64ab3712e2087e1d4aab6f3a14f120449e5f",
         "label": "WBTC/LBTC",
-        "supply_usd": 979049.7645078113,
+        "supply_usd": 982478.0443104004,
         "contributing_vault_ids": [
           115
         ],
         "supply_legs": [
           {
             "sym": "WBTC",
-            "usd": 29580.491339029453
+            "usd": 41063.64835656644
           },
           {
             "sym": "LBTC",
-            "usd": 949469.2731687819
+            "usd": 941414.3959538339
           }
         ]
       },
       {
         "dex_addr": "0x218c659b6bbb73d47c7926fc90d9893342534b84",
         "label": "PAXG/XAUt",
-        "supply_usd": 2121638.956190316,
+        "supply_usd": 2124207.1097290707,
         "contributing_vault_ids": [
           122,
           123,
@@ -4622,36 +5178,36 @@
         "supply_legs": [
           {
             "sym": "PAXG",
-            "usd": 1181096.4829804944
+            "usd": 1196797.1914878795
           },
           {
             "sym": "XAUt",
-            "usd": 940542.4732098219
+            "usd": 927409.9182411911
           }
         ]
       },
       {
         "dex_addr": "0xdd5f2afab5ae5484339f9ad40fb4d51fc5c96be3",
         "label": "GHO/sUSDe",
-        "supply_usd": 205384.74040921044,
+        "supply_usd": 205351.66890133702,
         "contributing_vault_ids": [
           125
         ],
         "supply_legs": [
           {
             "sym": "GHO",
-            "usd": 102384.42092212565
+            "usd": 102356.7179414726
           },
           {
             "sym": "sUSDe",
-            "usd": 103000.3194870848
+            "usd": 102994.95095986442
           }
         ]
       },
       {
         "dex_addr": "0xb0960263e39c70c9b6e9ea2a382b18095264a364",
         "label": "USDe/USDtb",
-        "supply_usd": 90046.36855957055,
+        "supply_usd": 90052.06284876526,
         "contributing_vault_ids": [
           137,
           138,
@@ -4660,18 +5216,18 @@
         "supply_legs": [
           {
             "sym": "USDe",
-            "usd": 52350.64425831213
+            "usd": 52354.7698269992
           },
           {
             "sym": "USDtb",
-            "usd": 37695.72430125841
+            "usd": 37697.29302176605
           }
         ]
       },
       {
         "dex_addr": "0x862fc0a67623a4e6f0776103340836c91728b06d",
         "label": "GHO/USDe",
-        "supply_usd": 371.0163396980636,
+        "supply_usd": 371.008371719418,
         "contributing_vault_ids": [
           139,
           141
@@ -4679,72 +5235,72 @@
         "supply_legs": [
           {
             "sym": "GHO",
-            "usd": 183.331579413006
+            "usd": 183.30882066375875
           },
           {
             "sym": "USDe",
-            "usd": 187.6847602850576
+            "usd": 187.69955105565924
           }
         ]
       },
       {
         "dex_addr": "0x79eea4a1be86c43a9a9c4384b0b28a07af24ae29",
         "label": "syrupUSDC/USDC",
-        "supply_usd": 496016.606838021,
+        "supply_usd": 496046.8023922118,
         "contributing_vault_ids": [
           145
         ],
         "supply_legs": [
           {
             "sym": "syrupUSDC",
-            "usd": 65161.350504742186
+            "usd": 65175.86484514357
           },
           {
             "sym": "USDC",
-            "usd": 430855.25633327884
+            "usd": 430870.9375470682
           }
         ]
       },
       {
         "dex_addr": "0x93b17a6497f045dc60309921e47c1fa4dc792302",
         "label": "syrupUSDT/USDT",
-        "supply_usd": 103.9797759552903,
+        "supply_usd": 103.98396621683192,
         "contributing_vault_ids": [
           149
         ],
         "supply_legs": [
           {
             "sym": "syrupUSDT",
-            "usd": 25.094962976128627
+            "usd": 25.09607237501652
           },
           {
             "sym": "USDT",
-            "usd": 78.88481297916167
+            "usd": 78.8878938418154
           }
         ]
       },
       {
         "dex_addr": "0xc0652bddcff7739dadf0c9567584b35ca63eb8e1",
         "label": "ETH/osETH",
-        "supply_usd": 8991084.209745584,
+        "supply_usd": 9016454.212408252,
         "contributing_vault_ids": [
           159
         ],
         "supply_legs": [
           {
             "sym": "ETH",
-            "usd": 134260.58422632434
+            "usd": 122006.14156231785
           },
           {
             "sym": "osETH",
-            "usd": 8856823.625519259
+            "usd": 8894448.070845934
           }
         ]
       },
       {
         "dex_addr": "0xb96cee75211700bc148b95b1c907d726791f4457",
         "label": "reUSD/USDT",
-        "supply_usd": 25345393.930497363,
+        "supply_usd": 25342356.475592375,
         "contributing_vault_ids": [
           164,
           170
@@ -4752,36 +5308,36 @@
         "supply_legs": [
           {
             "sym": "reUSD",
-            "usd": 10268891.42164191
+            "usd": 10215494.740715617
           },
           {
             "sym": "USDT",
-            "usd": 15076502.508855455
+            "usd": 15126861.73487676
           }
         ]
       },
       {
         "dex_addr": "0x40d66b5f8f1521f97c2aca54dd200fe3ca035328",
         "label": "PST/USDC",
-        "supply_usd": 5176153.117805228,
+        "supply_usd": 5176726.885804195,
         "contributing_vault_ids": [
           169
         ],
         "supply_legs": [
           {
             "sym": "PST",
-            "usd": 3167812.708703399
+            "usd": 3168313.382048696
           },
           {
             "sym": "USDC",
-            "usd": 2008340.409101829
+            "usd": 2008413.503755499
           }
         ]
       },
       {
         "dex_addr": "0xa2e3a4e2a08b5714fa974ce88466d736bd8b39d9",
         "label": "sUSDai/USDC",
-        "supply_usd": 15212833.948791018,
+        "supply_usd": 15213294.518590119,
         "contributing_vault_ids": [
           175,
           178
@@ -4789,18 +5345,18 @@
         "supply_legs": [
           {
             "sym": "sUSDai",
-            "usd": 3898984.460282542
+            "usd": 3899033.256305986
           },
           {
             "sym": "USDC",
-            "usd": 11313849.488508476
+            "usd": 11314261.262284134
           }
         ]
       },
       {
         "dex_addr": "0xb9b87a1b79891a8c9251f501b1b5d71bc7c8aa24",
         "label": "sUSDai/USDT",
-        "supply_usd": 15194633.342112498,
+        "supply_usd": 15195129.262285668,
         "contributing_vault_ids": [
           176,
           177
@@ -4808,29 +5364,29 @@
         "supply_legs": [
           {
             "sym": "sUSDai",
-            "usd": 3674014.7318137344
+            "usd": 3674060.7123275874
           },
           {
             "sym": "USDT",
-            "usd": 11520618.610298764
+            "usd": 11521068.549958082
           }
         ]
       },
       {
         "dex_addr": "0x4653583be64eb008d7f34cc6023a81c5033e6f70",
         "label": "USDai/USDC",
-        "supply_usd": 51.07516130115501,
+        "supply_usd": 51.077020755531244,
         "contributing_vault_ids": [
           180
         ],
         "supply_legs": [
           {
             "sym": "USDai",
-            "usd": 0.010648050259540784
+            "usd": 0.010648744068657153
           },
           {
             "sym": "USDC",
-            "usd": 51.06451325089547
+            "usd": 51.06637201146258
           }
         ]
       }
@@ -4839,25 +5395,25 @@
       {
         "dex_addr": "0x0b1a513ee24972daef112bc777a5610d4325c9e7",
         "label": "wstETH/ETH",
-        "borrow_usd": 24106359.259192288,
+        "borrow_usd": 24167093.52432902,
         "contributing_vault_ids": [
           44
         ],
         "borrow_legs": [
           {
             "sym": "wstETH",
-            "usd": 15362443.159025384
+            "usd": 15174874.245350495
           },
           {
             "sym": "ETH",
-            "usd": 8743916.100166902
+            "usd": 8992219.278978527
           }
         ]
       },
       {
         "dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "label": "USDC/USDT",
-        "borrow_usd": 42083259.94021848,
+        "borrow_usd": 42085052.61317477,
         "contributing_vault_ids": [
           45,
           46,
@@ -4878,36 +5434,36 @@
         "borrow_legs": [
           {
             "sym": "USDC",
-            "usd": 29321918.07915122
+            "usd": 28836172.34053956
           },
           {
             "sym": "USDT",
-            "usd": 12761341.861067256
+            "usd": 13248880.272635207
           }
         ]
       },
       {
         "dex_addr": "0x3c0441b42195f4ad6aa9a0978e06096ea616cda7",
         "label": "WBTC/cbBTC",
-        "borrow_usd": 3374233.90924023,
+        "borrow_usd": 3384785.8863714226,
         "contributing_vault_ids": [
           51
         ],
         "borrow_legs": [
           {
             "sym": "WBTC",
-            "usd": 3158450.890316338
+            "usd": 3101333.5867422284
           },
           {
             "sym": "cbBTC",
-            "usd": 215783.01892389197
+            "usd": 283452.29962919396
           }
         ]
       },
       {
         "dex_addr": "0xde632c3a214d5f14c1d8ddf0b92f8bcd188fee45",
         "label": "GHO/USDC",
-        "borrow_usd": 6167731.315917954,
+        "borrow_usd": 6167224.567930691,
         "contributing_vault_ids": [
           61,
           125,
@@ -4917,36 +5473,36 @@
         "borrow_legs": [
           {
             "sym": "GHO",
-            "usd": 4489598.978403845
+            "usd": 4537196.220846618
           },
           {
             "sym": "USDC",
-            "usd": 1678132.337514109
+            "usd": 1630028.347084073
           }
         ]
       },
       {
         "dex_addr": "0x836951eb21f3df98273517b7249dceff270d34bf",
         "label": "USDC/ETH",
-        "borrow_usd": 323877.9731862098,
+        "borrow_usd": 323980.97061692516,
         "contributing_vault_ids": [
           77
         ],
         "borrow_legs": [
           {
             "sym": "USDC",
-            "usd": 274124.66553798615
+            "usd": 272770.67506726994
           },
           {
             "sym": "ETH",
-            "usd": 49753.30764822362
+            "usd": 51210.295549655195
           }
         ]
       },
       {
         "dex_addr": "0xea734b615888c669667038d11950f44b177f15c0",
         "label": "USDC/USDT",
-        "borrow_usd": 194.49799067141237,
+        "borrow_usd": 194.50540422335206,
         "contributing_vault_ids": [
           126,
           127
@@ -4954,11 +5510,11 @@
         "borrow_legs": [
           {
             "sym": "USDC",
-            "usd": 193.7297547786846
+            "usd": 193.73713666821004
           },
           {
             "sym": "USDT",
-            "usd": 0.7682358927277683
+            "usd": 0.7682675551420107
           }
         ]
       }
@@ -4986,11 +5542,11 @@
           "name": "Wrapped liquid staked Ether 2.0",
           "symbol": "wstETH",
           "decimals": 18,
-          "price": "1813.327617001374",
+          "price": "1818.453628393115",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/18834/large/wstETH.png?1696518295",
           "coingeckoId": "wrapped-steth",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00",
+          "updatedAt": "2026-12-14T13:39:02.000+00:00",
           "stakingApr": "226"
         },
         "supply_token1": {
@@ -5001,30 +5557,30 @@
           "name": "ETH",
           "symbol": "ETH",
           "decimals": 18,
-          "price": "1449.68",
+          "price": "1452.57",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
           "coingeckoId": "ethereum",
-          "updatedAt": "2026-12-14T12:40:32.000+00:00"
+          "updatedAt": "2026-12-14T13:40:29.000+00:00"
         },
         "borrow_token1": {
           "address": "0x0000000000000000000000000000000000000000"
         },
-        "supply_usd": 60432614.19814846,
-        "borrow_usd": 55559896.5706884,
+        "supply_usd": 60603451.786910765,
+        "borrow_usd": 55670793.18387186,
         "supply_legs": [
           [
             "wstETH",
-            60432614.19814846
+            60603451.786910765
           ]
         ],
         "borrow_legs": [
           [
             "ETH",
-            55559896.5706884
+            55670793.18387186
           ]
         ],
-        "share_of_system_debt": 0.16259423378042767
+        "share_of_system_debt": 0.16214208642756187
       },
       {
         "id": 45,
@@ -5041,18 +5597,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x9F06FeF9059ECc3A34a341dE76f7Ece691Eed5fA",
-        "oracle_price_operate": "633368913505989679579708356370",
-        "oracle_price_liquidate": "633368913505989679579708356370",
+        "oracle_price_operate": "632879196408540565409825335181",
+        "oracle_price_liquidate": "632879196408540565409825335181",
         "supply_token0": {
           "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
           "name": "ETH",
           "symbol": "ETH",
           "decimals": 18,
-          "price": "1449.68",
+          "price": "1452.57",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
           "coingeckoId": "ethereum",
-          "updatedAt": "2026-12-14T12:40:32.000+00:00"
+          "updatedAt": "2026-12-14T13:40:29.000+00:00"
         },
         "supply_token1": {
           "address": "0x0000000000000000000000000000000000000000"
@@ -5062,42 +5618,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 586290.833224079,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 587460.7292427489,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "ETH",
-            586290.833224079
+            587460.7292427489
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 46,
@@ -5114,18 +5670,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x6eC8b393b5e2dbA6CCf61BadC370065E751Fe034",
-        "oracle_price_operate": "791364401418340613023392570448",
-        "oracle_price_liquidate": "791364401418340613023392570448",
+        "oracle_price_operate": "791359588054921461916269789766",
+        "oracle_price_liquidate": "791359588054921461916269789766",
         "supply_token0": {
           "address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
           "name": "Wrapped liquid staked Ether 2.0",
           "symbol": "wstETH",
           "decimals": 18,
-          "price": "1813.327617001374",
+          "price": "1818.453628393115",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/18834/large/wstETH.png?1696518295",
           "coingeckoId": "wrapped-steth",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00",
+          "updatedAt": "2026-12-14T13:39:02.000+00:00",
           "stakingApr": "226"
         },
         "supply_token1": {
@@ -5136,42 +5692,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 272295.9682139972,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 273065.7245327765,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "wstETH",
-            272295.9682139972
+            273065.7245327765
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 47,
@@ -5188,18 +5744,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x1A7463B855539C2aC182F31f94fAe24314ED6780",
-        "oracle_price_operate": "702947266454015382502355059269",
-        "oracle_price_liquidate": "702947266454015382502355059269",
+        "oracle_price_operate": "702403751785633423780973544239",
+        "oracle_price_liquidate": "702403751785633423780973544239",
         "supply_token0": {
           "address": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
           "name": "Wrapped eETH",
           "symbol": "weETH",
           "decimals": 18,
-          "price": "1608.208686641527",
+          "price": "1613.323775057069",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/33033/large/weETH.png?1701438396",
           "coingeckoId": "wrapped-eeth",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00",
+          "updatedAt": "2026-12-14T13:39:02.000+00:00",
           "stakingApr": "276"
         },
         "supply_token1": {
@@ -5210,42 +5766,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 1109053.812943398,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 1112581.283201407,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "weETH",
-            1109053.812943398
+            1112581.283201407
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 48,
@@ -5262,18 +5818,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0xC1835cB0cd9Bc170a738E7E1e321358aFd24c5D9",
-        "oracle_price_operate": "204923487463098194091597865499771074361130",
-        "oracle_price_liquidate": "204923487463098194091597865499771074361130",
+        "oracle_price_operate": "204308435340901197270103083908114511227980",
+        "oracle_price_liquidate": "204308435340901197270103083908114511227980",
         "supply_token0": {
           "address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
           "name": "Wrapped BTC",
           "symbol": "WBTC",
           "decimals": 8,
-          "price": "46784.520481939384",
+          "price": "46928.02709516389",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/7598/large/WBTCLOGO.png?1764496367",
           "coingeckoId": "wrapped-bitcoin",
-          "updatedAt": "2026-12-14T12:39:02.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "supply_token1": {
           "address": "0x0000000000000000000000000000000000000000"
@@ -5283,42 +5839,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 37511.90103842574,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 37626.98175743416,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "WBTC",
-            37511.90103842574
+            37626.98175743416
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 49,
@@ -5335,18 +5891,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x132f3186aaADE60279cF1a9E895919D5dA72e13C",
-        "oracle_price_operate": "204907094895506553567312480501330967883700",
-        "oracle_price_liquidate": "204907094895506553567312480501330967883700",
+        "oracle_price_operate": "204292091973543313804998684013393439752800",
+        "oracle_price_liquidate": "204292091973543313804998684013393439752800",
         "supply_token0": {
           "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
           "name": "Coinbase Wrapped BTC",
           "symbol": "cbBTC",
           "decimals": 8,
-          "price": "46743.94898458098",
+          "price": "46929.694728511866",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
           "coingeckoId": "coinbase-wrapped-btc",
-          "updatedAt": "2026-12-14T12:39:06.000+00:00"
+          "updatedAt": "2026-12-14T13:39:05.000+00:00"
         },
         "supply_token1": {
           "address": "0x0000000000000000000000000000000000000000"
@@ -5356,42 +5912,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 521306.8090484058,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 523378.3253027719,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "cbBTC",
-            521306.8090484058
+            523378.3253027719
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 50,
@@ -5408,18 +5964,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x025D261A41a499E0e86f05a4d7a2Ab107f2b55E6",
-        "oracle_price_operate": "551579122591868071830485311",
-        "oracle_price_liquidate": "551579122591868071830485311",
+        "oracle_price_operate": "551575344164850952850446991",
+        "oracle_price_liquidate": "551575344164850952850446991",
         "supply_token0": {
           "address": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
           "name": "Staked USDe",
           "symbol": "sUSDe",
           "decimals": 18,
-          "price": "1.263279081944",
+          "price": "1.263029256731",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/33669/large/sUSDe-Symbol-Color.png?1716307680",
           "coingeckoId": "ethena-staked-usde",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00",
+          "updatedAt": "2026-12-14T13:39:02.000+00:00",
           "stakingApr": "537"
         },
         "supply_token1": {
@@ -5430,42 +5986,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 2198.987066568274,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 2198.5521963799347,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "sUSDe",
-            2198.987066568274
+            2198.5521963799347
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 98,
@@ -5482,18 +6038,18 @@
         "supply_dex_addr": "0x1dd125c32e4b5086c63cc13b3ca02c4a2a61fa9b",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0xA0CeEccc24b066B46855A8594f3467121A00fAe0",
-        "oracle_price_operate": "974551058783047930381474035",
-        "oracle_price_liquidate": "974551058783047930381474035",
+        "oracle_price_operate": "974546041765517789822183858",
+        "oracle_price_liquidate": "974546041765517789822183858",
         "supply_token0": {
           "address": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
           "name": "Staked USDe",
           "symbol": "sUSDe",
           "decimals": 18,
-          "price": "1.263279081944",
+          "price": "1.263029256731",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/33669/large/sUSDe-Symbol-Color.png?1716307680",
           "coingeckoId": "ethena-staked-usde",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00",
+          "updatedAt": "2026-12-14T13:39:02.000+00:00",
           "stakingApr": "537"
         },
         "supply_token1": {
@@ -5501,57 +6057,57 @@
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token0": {
           "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 201461.03185997193,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 201458.90617523246,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "sUSDe",
-            42200.8779124348
+            42192.532295489225
           ],
           [
             "USDT",
-            159260.15394753712
+            159266.37387974325
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 99,
@@ -5568,75 +6124,75 @@
         "supply_dex_addr": "0xf063bd202e45d6b2843102cb4ece339026645d4a",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0xD9331AA84aA2e915081f5E8c5cf3189Fc90e8fe7",
-        "oracle_price_operate": "945529041066760131629975672",
-        "oracle_price_liquidate": "945529041066760131629975672",
+        "oracle_price_operate": "945519396184802997072515767",
+        "oracle_price_liquidate": "945519396184802997072515767",
         "supply_token0": {
           "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
           "name": "USDe",
           "symbol": "USDe",
           "decimals": 18,
-          "price": "0.999665015693",
+          "price": "0.999743795749",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059",
           "coingeckoId": "ethena-usde",
-          "updatedAt": "2026-12-14T12:39:02.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "supply_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token0": {
           "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 1688792.162344284,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 1688882.1857023041,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "USDe",
-            605447.0549894328
+            605494.7681254817
           ],
           [
             "USDT",
-            1083345.1073548512
+            1083387.4175768225
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 163,
@@ -5653,18 +6209,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x913F6a0C94B823c314Fcc2BdD9A16055d2Ea16E4",
-        "oracle_price_operate": "488869149811248455924455028",
-        "oracle_price_liquidate": "488869149811248455924455028",
+        "oracle_price_operate": "488862800162001842910500790",
+        "oracle_price_liquidate": "488862800162001842910500790",
         "supply_token0": {
           "address": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
           "name": "Re Protocol Deposit Token",
           "symbol": "reUSD",
           "decimals": 18,
-          "price": "1.118488106182",
+          "price": "1.118089065197",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055",
           "coingeckoId": "re-protocol-reusd",
-          "updatedAt": "2026-12-14T12:39:10.000+00:00",
+          "updatedAt": "2026-12-14T13:39:09.000+00:00",
           "stakingApr": "702"
         },
         "supply_token1": {
@@ -5675,42 +6231,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 3109661.852296179,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 3108552.423843879,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "reUSD",
-            3109661.852296179
+            3108552.423843879
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 168,
@@ -5727,18 +6283,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x5e025E665d2DCFc1af399dB5b8523510b66894c1",
-        "oracle_price_operate": "503748714801684934572422553911232000000",
-        "oracle_price_liquidate": "503748714801684934572422553911232000000",
+        "oracle_price_operate": "503742171890051713745439586253712000000",
+        "oracle_price_liquidate": "503742171890051713745439586253712000000",
         "supply_token0": {
           "address": "0x22ae3d9a738471f405169af055d31c687087d4c7",
           "name": "PayFi Strategy Token",
           "symbol": "PST",
           "decimals": 6,
-          "price": "1.153112072139",
+          "price": "1.153294321701",
           "chainId": "1",
           "logoUrl": null,
           "coingeckoId": null,
-          "updatedAt": "2026-12-14T12:31:00.000+00:00",
+          "updatedAt": "2026-12-14T13:40:01.000+00:00",
           "stakingApr": "800"
         },
         "supply_token1": {
@@ -5749,42 +6305,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 14479159.05647807,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 14481447.490065688,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "PST",
-            14479159.05647807
+            14481447.490065688
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 169,
@@ -5801,18 +6357,18 @@
         "supply_dex_addr": "0x40d66b5f8f1521f97c2aca54dd200fe3ca035328",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x5955023373871C9Fe8cd8232C89861CA6382E9e9",
-        "oracle_price_operate": "903731546093584773186498635",
-        "oracle_price_liquidate": "903731546093584773186498635",
+        "oracle_price_operate": "903721542755018631820526121",
+        "oracle_price_liquidate": "903721542755018631820526121",
         "supply_token0": {
           "address": "0x22ae3d9a738471f405169af055d31c687087d4c7",
           "name": "PayFi Strategy Token",
           "symbol": "PST",
           "decimals": 6,
-          "price": "1.153112072139",
+          "price": "1.153294321701",
           "chainId": "1",
           "logoUrl": null,
           "coingeckoId": null,
-          "updatedAt": "2026-12-14T12:31:00.000+00:00",
+          "updatedAt": "2026-12-14T13:40:01.000+00:00",
           "stakingApr": "800"
         },
         "supply_token1": {
@@ -5820,57 +6376,57 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token0": {
           "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 5176153.117805228,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 5176726.885804195,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "PST",
-            3167812.708703399
+            3168313.382048696
           ],
           [
             "USDC",
-            2008340.409101829
+            2008413.503755499
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 170,
@@ -5887,18 +6443,18 @@
         "supply_dex_addr": "0xb96cee75211700bc148b95b1c907d726791f4457",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x8fb2052d192b6FEd032A7E24EeC9852Ec69aD5cc",
-        "oracle_price_operate": "914279456385018719453974390",
-        "oracle_price_liquidate": "914279456385018719453974390",
+        "oracle_price_operate": "914269452584674931832886227",
+        "oracle_price_liquidate": "914269452584674931832886227",
         "supply_token0": {
           "address": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
           "name": "Re Protocol Deposit Token",
           "symbol": "reUSD",
           "decimals": 18,
-          "price": "1.118488106182",
+          "price": "1.118089065197",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055",
           "coingeckoId": "re-protocol-reusd",
-          "updatedAt": "2026-12-14T12:39:10.000+00:00",
+          "updatedAt": "2026-12-14T13:39:09.000+00:00",
           "stakingApr": "702"
         },
         "supply_token1": {
@@ -5906,57 +6462,57 @@
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token0": {
           "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 25345393.930497363,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 25342356.475592375,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "reUSD",
-            10268891.42164191
+            10215494.740715617
           ],
           [
             "USDT",
-            15076502.508855455
+            15126861.73487676
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 173,
@@ -5973,18 +6529,18 @@
         "supply_dex_addr": "0x0000000000000000000000000000000000000000",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0xf9c7c6CF9308AB07e5B77860af01eD85930420d0",
-        "oracle_price_operate": "494361789308981209639033389",
-        "oracle_price_liquidate": "494361789308981209639033389",
+        "oracle_price_operate": "494355368318897765007956044",
+        "oracle_price_liquidate": "494355368318897765007956044",
         "supply_token0": {
           "address": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
           "name": "Staked USDai",
           "symbol": "sUSDai",
           "decimals": 18,
-          "price": "1.131025204391",
+          "price": "1.131039359239",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/55857/large/USDai_Token_Full_Glyph.png?1755229050",
           "coingeckoId": "usdai",
-          "updatedAt": "2026-12-14T12:39:09.000+00:00",
+          "updatedAt": "2026-12-14T13:39:09.000+00:00",
           "stakingApr": "700"
         },
         "supply_token1": {
@@ -5995,42 +6551,42 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 17935853.95910953,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 17936078.427393306,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "sUSDai",
-            17935853.95910953
+            17936078.427393306
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 175,
@@ -6047,18 +6603,18 @@
         "supply_dex_addr": "0xa2e3a4e2a08b5714fa974ce88466d736bd8b39d9",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0x826ddA58E97A76bC16f56824A835867640113425",
-        "oracle_price_operate": "897041827797623562593248738",
-        "oracle_price_liquidate": "897041827797623562593248738",
+        "oracle_price_operate": "897033477074697148546059379",
+        "oracle_price_liquidate": "897033477074697148546059379",
         "supply_token0": {
           "address": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
           "name": "Staked USDai",
           "symbol": "sUSDai",
           "decimals": 18,
-          "price": "1.131025204391",
+          "price": "1.131039359239",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/55857/large/USDai_Token_Full_Glyph.png?1755229050",
           "coingeckoId": "usdai",
-          "updatedAt": "2026-12-14T12:39:09.000+00:00",
+          "updatedAt": "2026-12-14T13:39:09.000+00:00",
           "stakingApr": "700"
         },
         "supply_token1": {
@@ -6066,57 +6622,57 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token0": {
           "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 15212833.948791018,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 15213294.518590119,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "sUSDai",
-            3898984.460282542
+            3899033.256305986
           ],
           [
             "USDC",
-            11313849.488508476
+            11314261.262284134
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       },
       {
         "id": 176,
@@ -6133,18 +6689,18 @@
         "supply_dex_addr": "0xb9b87a1b79891a8c9251f501b1b5d71bc7c8aa24",
         "borrow_dex_addr": "0x667701e51b4d1ca244f17c78f7ab8744b4c99f9b",
         "oracle_addr": "0xEABC75dF1832Beb31dDFe18bD5Cf693b2D6d37F2",
-        "oracle_price_operate": "895145152744678170717922838",
-        "oracle_price_liquidate": "895145152744678170717922838",
+        "oracle_price_operate": "895136475174640296233998530",
+        "oracle_price_liquidate": "895136475174640296233998530",
         "supply_token0": {
           "address": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
           "name": "Staked USDai",
           "symbol": "sUSDai",
           "decimals": 18,
-          "price": "1.131025204391",
+          "price": "1.131039359239",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/55857/large/USDai_Token_Full_Glyph.png?1755229050",
           "coingeckoId": "usdai",
-          "updatedAt": "2026-12-14T12:39:09.000+00:00",
+          "updatedAt": "2026-12-14T13:39:09.000+00:00",
           "stakingApr": "700"
         },
         "supply_token1": {
@@ -6152,57 +6708,57 @@
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token0": {
           "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "name": "USD Coin",
           "symbol": "USDC",
           "decimals": 6,
-          "price": "0.999717814176",
+          "price": "0.999749252268",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
           "coingeckoId": "usd-coin",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
         "borrow_token1": {
           "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "name": "Tether USD",
           "symbol": "USDT",
           "decimals": 6,
-          "price": "0.999470355845",
+          "price": "0.999505046708",
           "chainId": "1",
           "logoUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
           "coingeckoId": "tether",
-          "updatedAt": "2026-12-14T12:39:03.000+00:00"
+          "updatedAt": "2026-12-14T13:39:02.000+00:00"
         },
-        "supply_usd": 15194633.342112498,
-        "borrow_usd": 42083259.94021848,
+        "supply_usd": 15195129.262285668,
+        "borrow_usd": 42085052.61317477,
         "supply_legs": [
           [
             "sUSDai",
-            3674014.7318137344
+            3674060.7123275874
           ],
           [
             "USDT",
-            11520618.610298764
+            11521068.549958082
           ]
         ],
         "borrow_legs": [
           [
             "USDC",
-            29321918.07915122
+            28836172.34053956
           ],
           [
             "USDT",
-            12761341.861067256
+            13248880.272635207
           ]
         ],
-        "share_of_system_debt": 0.12315529414740253
+        "share_of_system_debt": 0.12257339706973588
       }
     ],
     "vault_labels": {
@@ -6929,11 +7485,11 @@
     }
   },
   "tier_d": {
-    "generated_at": "2026-12-14T12:42:09Z",
+    "generated_at": "2026-12-14T13:42:05Z",
     "tvl_by_chain": {
       "ethereum": {
-        "collateral_usd": 432261581.61438525,
-        "debt_usd": 341708898.7652429,
+        "collateral_usd": 434444657.26818746,
+        "debt_usd": 343345730.96013033,
         "n_vaults": 120
       }
     },
